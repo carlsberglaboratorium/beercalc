@@ -18,4 +18,5 @@ See:
 - [docs/forensics/beercalc-domain-model.md](docs/forensics/beercalc-domain-model.md)
 - [docs/forensics/authoritative-sources.md](docs/forensics/authoritative-sources.md)
 - [docs/forensics/source-matrix.md](docs/forensics/source-matrix.md)
+- [docs/forensics/playwright-regression-capture.md](docs/forensics/playwright-regression-capture.md)
 - [tasks.md](tasks.md)

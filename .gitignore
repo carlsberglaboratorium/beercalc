@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+*.egg-info/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+.Python
+playwright-report/
