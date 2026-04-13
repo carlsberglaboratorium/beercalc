@@ -33,6 +33,16 @@ Evidence strongly supports:
 The computed value from the captured fixture matches the BeerCalc total within
 floating-point noise.
 
+#### Composition totals from the `kg*` rows
+
+Evidence strongly supports:
+
+- `OE%P_total = 100 * kgOE_total / kgBeer_total`
+- `ER%_total = 100 * kgER_total / kgBeer_total`
+- `A%mas_total = 100 * kgAlcohol_total / kgBeer_total`
+
+These all match the captured BeerCalc totals to floating-point precision.
+
 #### Total `Color`
 
 Evidence strongly supports:
@@ -50,6 +60,15 @@ Evidence strongly supports:
 
 This matches the live output to floating-point precision and fits all current
 blend probes.
+
+#### Total `kgBOD5`
+
+Evidence strongly supports:
+
+`kgBOD5_total = BOD5_total * hl_total / 10`
+
+This matches the captured fixture exactly once BeerCalc's reported `hl beer`
+total is used.
 
 ## Target-solver behavior
 
@@ -89,22 +108,25 @@ Interpretation:
 
 These returned `Target cannot be reached with these beers.`:
 - `A%mas = 3.0`
-- earlier probes also failed for:
-  - `ER% = 4.0`
-  - `OE%P = 8.5`
-  - `EA% = 2.5`
+- `ER% = 4.0`
+- `OE%P = 8.0`
+- `A%mas = 3.2` with a closer pair of beers (`A%mas 3.45` and `3.00`)
+- `ER% = 4.2` with a closer pair of beers (`ER% 4.56` and `4.00`)
+- `OE%P = 10.0` with a closer pair of beers
+- earlier probes also failed for `EA% = 2.5`
 
 Current interpretation:
 - the live site's target solver is selective
 - color and bitterness target paths are definitely usable
-- at least some composition-based target paths either have stricter
-  prerequisites or are currently broken on the live site
+- composition-based target paths do not currently reproduce as working behavior
+  even when the target lies comfortably between the two source beers
 
 ## Practical implications
 
 - blend-mode support is now much better understood than target-mode support
 - a constrained modern blend implementation can likely ship with:
   - exact total `hl beer`
+  - exact composition totals derived from the blended `kg*` rows
   - exact total `Color`
   - exact total `Bitterness`
 - target-mode support should initially focus on the target paths we have
@@ -114,7 +136,7 @@ Current interpretation:
 
 ## Remaining gaps
 
-- whether composition targets can succeed with a different source-beer setup
+- whether any composition target can succeed at all on the current live site
 - whether target solving works for 3-component blends
 - whether BeerCalc applies any hidden bounds or prerequisites before allowing a
   composition target to solve

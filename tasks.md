@@ -14,11 +14,12 @@
 - [DONE] 2026-04-13 Capture live `Decimals` toggle behavior and a non-identical two-beer blend probe.
 - [DONE] 2026-04-13 Capture additional blend-weighting probes, including asymmetric and 3-component blends.
 - [DONE] 2026-04-13 Recover evidence-backed equations for total `hl beer`, blend `Color`, and blend `Bitterness`, plus first successful target-blend paths.
+- [DONE] 2026-04-13 Confirm that blended `OE%P`, `ER%`, and `A%mas` totals are derived from total `kg*` rows and document repeated live composition-target failures.
 - [PENDING] Recover the exact Sugar Table used by the legacy calculator.
 - [PENDING] Recover the exact Alcohol Table used by the legacy calculator.
 - [PENDING] Confirm the intended corrected form of the published Tabarie formula text.
 - [PENDING] Recover exact mass-balance formulas for `kgBeer`, `kgOE`, `kgER`, `kgAlcohol`, and `kgBOD5`.
-- [PENDING] Recover the remaining exact blend equations for the composition rows beyond `hl beer`, `Color`, and `Bitterness`.
+- [PENDING] Recover the remaining exact blend equations for composition and density rows beyond the already verified `OE%P`, `ER%`, `A%mas`, `hl beer`, `Color`, and `Bitterness`.
 - [PENDING] Recover exact rounding and decimal-display behavior from the legacy calculator.
 - [PENDING] Expand the regression corpus to include successful composition-target scenarios from the live legacy site.
 - [PENDING] Implement a deterministic calculation engine behind a structured API or ChatGPT tool.

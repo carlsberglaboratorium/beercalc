@@ -23,6 +23,13 @@ TARGET_BASE_FIELDS = {
     "Color2": "10",
     "Bitterness2": "15",
 }
+SECONDARY_TARGET_BASE_FIELDS = {
+    "ERp1": "4.56",
+    "pAmas1": "3.45",
+    "hl1": "100",
+    "ERp2": "4.00",
+    "pAmas2": "3.00",
+}
 TARGET_SCENARIOS = {
     "target_color_15": {
         **TARGET_BASE_FIELDS,
@@ -39,6 +46,26 @@ TARGET_SCENARIOS = {
     "target_abv_3_0": {
         **TARGET_BASE_FIELDS,
         "target_pAmas": "3.0",
+    },
+    "target_extract_4_0": {
+        **TARGET_BASE_FIELDS,
+        "target_ERp": "4.0",
+    },
+    "target_oe_8_0": {
+        **TARGET_BASE_FIELDS,
+        "target_OEpP": "8.0",
+    },
+    "target_abv_3_2_closer_pair": {
+        **SECONDARY_TARGET_BASE_FIELDS,
+        "target_pAmas": "3.2",
+    },
+    "target_extract_4_2_closer_pair": {
+        **SECONDARY_TARGET_BASE_FIELDS,
+        "target_ERp": "4.2",
+    },
+    "target_oe_10_0_closer_pair": {
+        **SECONDARY_TARGET_BASE_FIELDS,
+        "target_OEpP": "10.0",
     },
 }
 
@@ -57,6 +84,10 @@ def compute_candidate_checks(capture: dict[str, object]) -> dict[str, float]:
 
     candidates = {
         "hl_from_kg_and_sg": kg_total / (100 * sg_total),
+        "oe_from_kgOE": 0.0,
+        "er_from_kgER": 0.0,
+        "amas_from_kgAlcohol": 0.0,
+        "kgBOD5_from_bod5_and_hl": 0.0,
         "color_from_nominal_volumes": 0.0,
         "bitterness_from_component_kg": 0.0,
     }
@@ -84,8 +115,16 @@ def compute_candidate_checks(capture: dict[str, object]) -> dict[str, float]:
             )
 
     if hl_total:
+        candidates["kgBOD5_from_bod5_and_hl"] = (
+            value("BOD5", "total_blend") * hl_total / 10
+        )
         candidates["color_from_nominal_volumes"] = color_numerator / hl_total
     if kg_total:
+        candidates["oe_from_kgOE"] = 100 * value("kgOE", "total_blend") / kg_total
+        candidates["er_from_kgER"] = 100 * value("kgER", "total_blend") / kg_total
+        candidates["amas_from_kgAlcohol"] = (
+            100 * value("kgAlcohol", "total_blend") / kg_total
+        )
         candidates["bitterness_from_component_kg"] = bitterness_numerator / kg_total
     candidates["nominal_volume_sum"] = nominal_volume_total
     return candidates
