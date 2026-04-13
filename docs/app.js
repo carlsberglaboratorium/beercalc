@@ -112,7 +112,6 @@ const DOC_ID_VALUES = {
 const state = createEmptyState();
 
 const bodyElement = document.getElementById("matrix-body");
-const variableRow = document.getElementById("variable-row");
 const statusMessage = document.getElementById("status-message");
 
 document.getElementById("calculate-button").addEventListener("click", () => render());
@@ -148,7 +147,6 @@ function createEmptyState() {
 
 function render(message = "", variant = "") {
   const calculations = calculateState();
-  renderVariableSelector();
   renderBody(calculations);
 
   if (message) {
@@ -165,35 +163,6 @@ function render(message = "", variant = "") {
     "Legacy matrix ready. Use the fixture loaders or enter ER% + A%mas per beer.",
     "success",
   );
-}
-
-function renderVariableSelector() {
-  const cells = [];
-  for (let index = 0; index < 5; index += 1) {
-    cells.push(`
-      <th>
-        <label class="variable-control">
-          <input type="radio" name="variable-component" value="${index}" ${
-            state.variableIndex === index ? "checked" : ""
-          }>
-        </label>
-      </th>
-    `);
-  }
-  variableRow.innerHTML = `
-    <th class="row-label muted">Variable</th>
-    <th class="unit-label muted"></th>
-    ${cells.join("")}
-    <th class="muted">blend output</th>
-    <th class="muted">target input</th>
-  `;
-
-  for (const radio of variableRow.querySelectorAll("input[type='radio']")) {
-    radio.addEventListener("change", (event) => {
-      state.variableIndex = Number.parseInt(event.target.value, 10);
-      render("Updated variable volume column.", "success");
-    });
-  }
 }
 
 function renderBody(calculations) {
@@ -223,92 +192,163 @@ function renderBeerCell(row, index, calculations) {
   const beerState = state.beers[index];
   const beerResult = calculations.beers[index];
   const columnKey = `calc_${index}`;
+  const alignClass = row.kind === "text-input" ? "align-left" : "align-right";
 
   if (row.kind === "labels") {
-    return `<td class="value-cell"><span class="readonly-value">${DOC_ID_VALUES[columnKey]}</span></td>`;
+    return `
+      <td class="value-cell classic-label">
+        <div class="cell-pad">${DOC_ID_VALUES[columnKey]}</div>
+      </td>
+    `;
   }
 
   if (row.kind === "text-input") {
     return `
-      <td class="value-cell">
+      <td class="value-cell classic-beer">
+        <div class="cell-pad">
         <input
-          class="matrix-input text-input"
+          class="matrix-input text-input classic-beer-input"
           data-row="${row.key}"
           data-index="${index}"
           value="${escapeAttribute(beerState[row.key] ?? "")}"
         >
+        </div>
       </td>
     `;
   }
 
-  if (row.kind === "number-input") {
+  if (row.kind === "number-input" && row.key === "hl") {
     const value = beerState[row.key] ?? "";
     return `
-      <td class="value-cell">
-        <input
-          class="matrix-input"
-          inputmode="decimal"
-          data-row="${row.key}"
-          data-index="${index}"
-          value="${escapeAttribute(value)}"
-        >
+      <td class="value-cell classic-beer headerish">
+        <div class="cell-pad">
+          <div class="hl-stack">
+            <input
+              class="matrix-input classic-beer-input"
+              inputmode="decimal"
+              data-row="${row.key}"
+              data-index="${index}"
+              value="${escapeAttribute(value)}"
+            >
+            <label class="variable-radio">
+              <input
+                type="radio"
+                name="variable-component"
+                value="${index}"
+                ${state.variableIndex === index ? "checked" : ""}
+              >
+            </label>
+          </div>
+        </div>
       </td>
     `;
   }
 
-  const cellValue = beerResult?.[row.key];
-  return `
-    <td class="value-cell">
-      <span class="readonly-value">${formatValue(cellValue, row.decimals)}</span>
-    </td>
-  `;
+  if (row.kind === "number-input" || row.kind === "derived") {
+    const value = beerState[row.key] ?? "";
+    if (row.kind === "number-input") {
+      return `
+        <td class="value-cell classic-beer">
+          <div class="cell-pad">
+            <input
+              class="matrix-input classic-beer-input"
+              inputmode="decimal"
+              data-row="${row.key}"
+              data-index="${index}"
+              value="${escapeAttribute(value)}"
+            >
+          </div>
+        </td>
+      `;
+    }
+
+    const cellValue = beerResult?.[row.key];
+    return `
+      <td class="value-cell classic-beer">
+        <div class="cell-pad ${alignClass}">
+          <span class="readonly-value ${alignClass}">${formatValue(cellValue, row.decimals)}</span>
+        </div>
+      </td>
+    `;
+  }
+
+  return `<td class="value-cell classic-empty"><div class="cell-pad"></div></td>`;
 }
 
 function renderTotalCell(row, total) {
   if (row.kind === "labels") {
-    return `<td class="value-cell"><span class="readonly-value">${DOC_ID_VALUES.total}</span></td>`;
+    return `
+      <td class="value-cell classic-label">
+        <div class="cell-pad">${DOC_ID_VALUES.total}</div>
+      </td>
+    `;
   }
 
   if (row.kind === "text-input") {
-    return `<td class="value-cell"><span class="readonly-value"></span></td>`;
+    return `<td class="value-cell classic-total"><div class="cell-pad"></div></td>`;
   }
 
   const value = total?.[row.key];
+  const alignClass = "align-right";
   return `
-    <td class="value-cell">
-      <span class="readonly-value">${formatValue(value, row.decimals)}</span>
+    <td class="value-cell classic-total">
+      <div class="cell-pad ${alignClass}">
+        <span class="readonly-value ${alignClass}">${formatValue(value, row.decimals)}</span>
+      </div>
     </td>
   `;
 }
 
 function renderTargetCell(row) {
   if (row.kind === "labels") {
-    return `<td class="value-cell"><span class="readonly-value">${DOC_ID_VALUES.target}</span></td>`;
+    return `
+      <td class="value-cell classic-label classic-target">
+        <div class="cell-pad">${DOC_ID_VALUES.target}</div>
+      </td>
+    `;
   }
 
   if (row.key === "beername") {
-    return `<td class="value-cell"><span class="readonly-value">for blending</span></td>`;
+    return `
+      <td class="value-cell classic-target">
+        <div class="cell-pad align-left">
+          <span class="readonly-value align-left">for blending</span>
+        </div>
+      </td>
+    `;
   }
 
   if (row.kind === "number-input" && row.target) {
     const value = state.target[row.key] ?? "";
     return `
-      <td class="value-cell">
+      <td class="value-cell classic-target">
+        <div class="cell-pad">
         <input
-          class="matrix-input"
+          class="matrix-input classic-target-input"
           inputmode="decimal"
           data-target="${row.key}"
           value="${escapeAttribute(value)}"
         >
+        </div>
       </td>
     `;
   }
 
   if (row.key === "hl") {
-    return `<td class="value-cell"><span class="pending-chip">Variable via radios above</span></td>`;
+    return `
+      <td class="value-cell classic-target">
+        <div class="cell-pad">
+          <span class="readonly-value">Variable</span>
+        </div>
+      </td>
+    `;
   }
 
-  return `<td class="value-cell"><span class="pending-chip">Read only</span></td>`;
+  return `
+    <td class="value-cell classic-target">
+      <div class="cell-pad"></div>
+    </td>
+  `;
 }
 
 function attachInputs() {
@@ -325,6 +365,13 @@ function attachInputs() {
     input.addEventListener("input", (event) => {
       state.target[event.target.dataset.target] = event.target.value;
       render();
+    });
+  }
+
+  for (const radio of bodyElement.querySelectorAll("input[type='radio'][name='variable-component']")) {
+    radio.addEventListener("change", (event) => {
+      state.variableIndex = Number.parseInt(event.target.value, 10);
+      render("Updated variable volume column.", "success");
     });
   }
 }

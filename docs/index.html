@@ -3,106 +3,89 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>BeerCalc Clone</title>
+    <title>The Scandinavian Beer Calculator</title>
     <link rel="stylesheet" href="app.css">
   </head>
   <body>
-    <main class="page-shell">
-      <section class="hero">
-        <div>
-          <p class="eyebrow">GitHub Pages Clone</p>
-          <h1>BeerCalc</h1>
-          <p class="hero-copy">
-            Legacy-style 5-column calculator for field-for-field comparison with
-            the original BeerCalc layout.
-          </p>
-        </div>
-        <div class="hero-card">
-          <p class="hero-card-title">Current engine scope</p>
-          <p>
-            Supported input path: <strong>ER% + A%mas</strong> per beer, plus
-            blend totals and target solving for <strong>Color</strong> and
-            <strong>Bitterness</strong>.
-          </p>
-          <p>
-            Table-driven gravity rows use the standards-backed OIML/Goldiner
-            path documented in the forensics rather than the unrecovered legacy
-            tables.
-          </p>
-        </div>
-      </section>
-
-      <section class="toolbar">
-        <div class="button-row">
-          <button type="button" data-preset="single">Single Beer Fixture</button>
-          <button type="button" data-preset="identical_blend">Identical Blend Fixture</button>
-          <button type="button" data-preset="non_identical_blend">Non-identical Blend Fixture</button>
-          <button type="button" data-preset="target_color">Target Color Fixture</button>
-        </div>
-        <div class="button-row">
-          <button type="button" class="accent" id="calculate-button">Calculate</button>
-          <button type="button" id="clear-button">Clear</button>
-        </div>
-      </section>
-
-      <section class="status-panel">
-        <p id="status-message" class="status-message">
-          Enter ER% and A%mas in one or more columns. Add hl, Color, and
-          Bitterness to activate blend totals and target solving.
-        </p>
-      </section>
-
-      <section class="matrix-shell">
-        <table class="calc-matrix" id="calc-matrix">
-          <thead>
-            <tr>
-              <th class="row-label">Field</th>
-              <th class="unit-label">Unit</th>
-              <th>Calc No. 1</th>
-              <th>Calc No. 2</th>
-              <th>Calc No. 3</th>
-              <th>Calc No. 4</th>
-              <th>Calc No. 5</th>
-              <th>Total Blend</th>
-              <th>Target</th>
-            </tr>
-            <tr id="variable-row">
-              <th class="row-label muted">Variable</th>
-              <th class="unit-label muted"></th>
-              <th></th>
-              <th></th>
-              <th></th>
-              <th></th>
-              <th></th>
-              <th class="muted">blend output</th>
-              <th class="muted">target input</th>
-            </tr>
-          </thead>
-          <tbody id="matrix-body"></tbody>
-        </table>
-      </section>
-
-      <section class="notes">
-        <div>
-          <h2>Notes</h2>
-          <p>
-            This clone preserves the legacy matrix shape so the current
-            reimplementation can be compared row-for-row with BeerCalc.
-          </p>
-          <p>
-            The live engine currently exposes the verified path recovered from
-            the forensic work. Rows outside that path stay visible but are
-            intentionally not editable.
-          </p>
-        </div>
-        <div>
-          <h2>Forensics</h2>
-          <ul class="link-list">
-            <li><a href="forensics/beercalc-formulas.md">Formula forensics</a></li>
-            <li><a href="forensics/blend-equations-and-targets.md">Blend equations and targets</a></li>
-            <li><a href="forensics/source-matrix.md">Source matrix</a></li>
+    <main class="legacy-page">
+      <aside class="legacy-sidebar">
+        <nav class="sidebar-nav">
+          <h2>Main menu</h2>
+          <ul>
+            <li><a href="#calculator">Calculator</a></li>
+            <li><a href="forensics/beercalc-formulas.md">Instructions</a></li>
+            <li><a href="forensics/playwright-regression-capture.md">Exercises</a></li>
+            <li><a href="forensics/source-matrix.md">About</a></li>
+            <li><a href="forensics/authoritative-sources.md">Contact</a></li>
+            <li><a href="forensics/blend-equations-and-targets.md">Print-friendly</a></li>
+            <li><a href="forensics/single-beer-solver-matrix.md">Export to Excel</a></li>
           </ul>
+        </nav>
+
+        <div class="sidebar-divider"></div>
+
+        <section class="comparison-panel">
+          <h2>Comparison fixtures</h2>
+          <div class="fixture-buttons">
+            <button type="button" data-preset="single">Single Beer</button>
+            <button type="button" data-preset="identical_blend">Identical Blend</button>
+            <button type="button" data-preset="non_identical_blend">Blend</button>
+            <button type="button" data-preset="target_color">Target Color</button>
+          </div>
+        </section>
+
+        <div class="seal">
+          <div class="seal-inner">
+            <span class="seal-year">Est.1925</span>
+            <span class="seal-name">Scandinavian School of Brewing</span>
+          </div>
         </div>
+      </aside>
+
+      <section class="legacy-main" id="calculator">
+        <header class="title-bar">
+          <h1>The Scandinavian Beer Calculator</h1>
+          <p id="status-message" class="status-message">
+            Enter ER% and A%mas in one or more columns to calculate the verified
+            legacy comparison path.
+          </p>
+        </header>
+
+        <section class="matrix-wrap">
+          <table class="calc-matrix" id="calc-matrix">
+            <thead>
+              <tr>
+                <th class="doc-head">Doc. id:</th>
+                <th class="unit-head"></th>
+                <th>Calc No. 1</th>
+                <th>Calc No. 2</th>
+                <th>Calc No. 3</th>
+                <th>Calc No. 4</th>
+                <th>Calc No. 5</th>
+                <th class="total-head">Total Blend</th>
+                <th class="target-head">Target</th>
+              </tr>
+            </thead>
+            <tbody id="matrix-body"></tbody>
+          </table>
+        </section>
+
+        <section class="button-strip">
+          <button type="button" class="legacy-button primary" id="calculate-button">Calculate</button>
+          <button type="button" class="legacy-button" id="clear-button">Clear</button>
+          <button type="button" class="legacy-button" data-preset="single">Single</button>
+          <button type="button" class="legacy-button" data-preset="identical_blend">Identical</button>
+          <button type="button" class="legacy-button" data-preset="non_identical_blend">Blend</button>
+          <button type="button" class="legacy-button" data-preset="target_color">Target</button>
+        </section>
+
+        <section class="engine-note">
+          <p>
+            This clone now follows the legacy screen structure more closely, but
+            the engine still reflects the currently verified scope only:
+            ER% + A%mas, blend totals, and Color/Bitterness targets.
+          </p>
+        </section>
       </section>
     </main>
 
