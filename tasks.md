@@ -5,6 +5,8 @@
 - [DONE] 2026-04-13 Recover the legacy calculator field inventory from `http://beercalc.com/?action=calculator`.
 - [DONE] 2026-04-13 Recover documented formulas and workflow notes from `http://beercalc.com/?action=instructions`.
 - [DONE] 2026-04-13 Create initial forensic docs for formulas and a modern engine-first domain model.
+- [DONE] 2026-04-13 Create the repository `main` branch and set it as the GitHub default branch.
+- [DONE] 2026-04-13 Document authoritative external source candidates and a field-to-source matrix with URLs.
 - [PENDING] Recover the exact Sugar Table used by the legacy calculator.
 - [PENDING] Recover the exact Alcohol Table used by the legacy calculator.
 - [PENDING] Confirm the intended corrected form of the published Tabarie formula text.

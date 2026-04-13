@@ -7,6 +7,10 @@ Primary source pages on the legacy site:
 - `http://beercalc.com/?action=instructions`
 - `http://beercalc.com/doExcel.asp?...`
 
+Related standards and reference-source notes are tracked separately in:
+- [authoritative-sources.md](authoritative-sources.md)
+- [source-matrix.md](source-matrix.md)
+
 This document captures only behavior and formulas recoverable from the legacy
 site itself. Where the site implies additional behavior that is not fully
 published, that gap is marked explicitly.
@@ -188,6 +192,18 @@ Described by the site as:
 Known uses:
 - `SGA` lookup from alcohol
 - likely inverse alcohol-from-gravity solving
+
+## Source notes
+
+Legacy-site-only findings in this document should be read together with the
+authoritative-source mapping in [authoritative-sources.md](authoritative-sources.md).
+
+In particular:
+- the BeerCalc "Alcohol Table" aligns with OIML Recommendation R 22
+- the BeerCalc sugar/extract table aligns with the
+  Goldiner/Klemann-Block-Kampf table family used by MEBAK and cited by ASBC/BCOJ
+- ASBC/BCOJ public material gives at least one Goldiner-derived polynomial:
+  `ER = -460.234 + 662.649 × SGER - 202.414 × SGER^2`
 
 ## Open gaps
 

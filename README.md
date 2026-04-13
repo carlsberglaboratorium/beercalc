@@ -16,4 +16,6 @@ Current non-goals:
 See:
 - [docs/forensics/beercalc-formulas.md](docs/forensics/beercalc-formulas.md)
 - [docs/forensics/beercalc-domain-model.md](docs/forensics/beercalc-domain-model.md)
+- [docs/forensics/authoritative-sources.md](docs/forensics/authoritative-sources.md)
+- [docs/forensics/source-matrix.md](docs/forensics/source-matrix.md)
 - [tasks.md](tasks.md)
