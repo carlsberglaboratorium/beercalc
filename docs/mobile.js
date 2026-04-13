@@ -61,7 +61,7 @@ const elements = {
   mass: document.getElementById("mass-metrics"),
 };
 
-document.getElementById("calculate-button").addEventListener("click", render);
+document.getElementById("calculate-button").addEventListener("click", () => render());
 document.getElementById("clear-button").addEventListener("click", () => {
   elements.beername.value = "";
   elements.er.value = "";
