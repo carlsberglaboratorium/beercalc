@@ -6,12 +6,15 @@ calculator at `http://beercalc.com/?action=calculator`.
 Current scope:
 - recover the calculation model from the legacy ASP application
 - document formulas, field semantics, and data dependencies
+- maintain a static client-side comparison clone with the legacy matrix layout
 - prepare a clean engine-first design for a modern rebuild
 
 Current non-goals:
-- cloning the legacy ASP UI
-- implementing the full calculator
+- implementing every legacy input path and target mode before the forensic work is complete
 - building a ChatGPT bot before the calculation spec is stable
+
+Static clone:
+- [docs/index.html](docs/index.html)
 
 See:
 - [docs/forensics/beercalc-formulas.md](docs/forensics/beercalc-formulas.md)
