@@ -84,3 +84,6 @@ Selected total-blend outputs:
 - compare the same blend before and after `Decimals`
 - probe whether `hl beer` total is a direct volume sum or a density-adjusted
   quantity
+
+Follow-up results for those blend questions are tracked in:
+- [blend-weighting.md](blend-weighting.md)

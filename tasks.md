@@ -12,6 +12,7 @@
 - [DONE] 2026-04-13 Expand `.gitignore` to cover Python build/cache artifacts and `.DS_Store`.
 - [DONE] 2026-04-13 Probe single-beer solver-path compatibility across verified input-pair combinations.
 - [DONE] 2026-04-13 Capture live `Decimals` toggle behavior and a non-identical two-beer blend probe.
+- [DONE] 2026-04-13 Capture additional blend-weighting probes, including asymmetric and 3-component blends.
 - [PENDING] Recover the exact Sugar Table used by the legacy calculator.
 - [PENDING] Recover the exact Alcohol Table used by the legacy calculator.
 - [PENDING] Confirm the intended corrected form of the published Tabarie formula text.

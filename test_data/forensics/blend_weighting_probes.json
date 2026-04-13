@@ -1,0 +1,1715 @@
+{
+  "non_identical_equal_volume": {
+    "description": "Two beers with different compositions at equal nominal volumes to distinguish volume-weighted from mass-weighted blend rows.",
+    "errors": [
+      "Less than 2 yellow numbers: Calc No. 3, 4, 5"
+    ],
+    "final_table": {
+      "A%mas": {
+        "unit": "g/100 g",
+        "values": {
+          "calc_1": "3.45",
+          "calc_2": "1.5",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "2.47822970"
+        }
+      },
+      "A%vol": {
+        "unit": "ml/100 ml",
+        "values": {
+          "calc_1": "4.41252221",
+          "calc_2": "1.90581984",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "3.15906334"
+        }
+      },
+      "ADF%": {
+        "unit": "%",
+        "values": {
+          "calc_1": "73.5174090",
+          "calc_2": "74.4526129",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "74.0168895"
+        }
+      },
+      "BOD5": {
+        "unit": "g/liter",
+        "values": {
+          "calc_1": "112.154428",
+          "calc_2": "48.6169877",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "80.3829678"
+        }
+      },
+      "Beer sample:": {
+        "unit": "",
+        "values": {
+          "calc_1": "",
+          "calc_2": "",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "for blending",
+          "total_blend": ""
+        }
+      },
+      "Bitterness": {
+        "unit": "",
+        "values": {
+          "calc_1": "30",
+          "calc_2": "15",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "22.5248438"
+        }
+      },
+      "CalVal": {
+        "unit": "kCal/100 ml",
+        "values": {
+          "calc_1": "42.8139000",
+          "calc_2": "18.6850000",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "30.7894136"
+        }
+      },
+      "Color": {
+        "unit": "",
+        "values": {
+          "calc_1": "20",
+          "calc_2": "10",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "14.9994886"
+        }
+      },
+      "Doc. id:": {
+        "unit": "",
+        "values": {
+          "calc_1": "Calc No. 1",
+          "calc_2": "Calc No. 2",
+          "calc_3": "Calc No. 3",
+          "calc_4": "Calc No. 4",
+          "calc_5": "Calc No. 5",
+          "target": "Target",
+          "total_blend": "Total Blend"
+        }
+      },
+      "EA%": {
+        "unit": "%P",
+        "values": {
+          "calc_1": "2.98572873",
+          "calc_2": "1.28226420",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "2.12769905"
+        }
+      },
+      "ER%": {
+        "unit": "%P",
+        "values": {
+          "calc_1": "4.56",
+          "calc_2": "2",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "3.28424001"
+        }
+      },
+      "Energy": {
+        "unit": "kJ/100 ml",
+        "values": {
+          "calc_1": "177.486930",
+          "calc_2": "77.4595000",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "127.638886"
+        }
+      },
+      "FRZP\u00b0": {
+        "unit": "\u00b0C",
+        "values": {
+          "calc_1": "-2.0984223",
+          "calc_2": "-1.0231429",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "-1.5654804"
+        }
+      },
+      "OE%P": {
+        "unit": "%P",
+        "values": {
+          "calc_1": "11.2745850",
+          "calc_2": "5.01945132",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "8.18906216"
+        }
+      },
+      "RDF%ASBC": {
+        "unit": "%",
+        "values": {
+          "calc_1": "60.9898698",
+          "calc_2": "60.7811926",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "60.9267719"
+        }
+      },
+      "RDF%Classic": {
+        "unit": "%",
+        "values": {
+          "calc_1": "59.5545244",
+          "calc_2": "60.1538091",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "59.8940654"
+        }
+      },
+      "SGA": {
+        "unit": "",
+        "values": {
+          "calc_1": "0.99373352",
+          "calc_2": "0.99717940",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "0.99542193"
+        }
+      },
+      "SGBeer": {
+        "unit": "",
+        "values": {
+          "calc_1": "1.01168263",
+          "calc_2": "1.00500233",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1.00830810"
+        }
+      },
+      "SGE": {
+        "unit": "",
+        "values": {
+          "calc_1": "1.01792663",
+          "calc_2": "1.00780792",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1.01286069"
+        }
+      },
+      "TMXD\u00b0": {
+        "unit": "\u00b0C",
+        "values": {
+          "calc_1": "1.86400000",
+          "calc_2": "3.06000000",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "2.46001911"
+        }
+      },
+      "hl beer": {
+        "unit": "hl",
+        "values": {
+          "calc_1": "100",
+          "calc_2": "100",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "Variable [checked:0]",
+          "total_blend": "200.006817"
+        }
+      },
+      "kgAlcohol": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "349.030507",
+          "calc_2": "150.750349",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "499.780856"
+        }
+      },
+      "kgBOD5": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "1121.54428",
+          "calc_2": "486.169877",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1607.71415"
+        }
+      },
+      "kgBeer": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "10116.8263",
+          "calc_2": "10050.0233",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "20166.8496"
+        }
+      },
+      "kgER": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "461.327279",
+          "calc_2": "201.000466",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "662.327745"
+        }
+      },
+      "kgOE": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "1140.63019",
+          "calc_2": "504.456028",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1651.47585"
+        }
+      }
+    },
+    "final_values": {
+      "ADFp3": "",
+      "ADFp4": "",
+      "ADFp5": "",
+      "BOD53": "",
+      "BOD54": "",
+      "BOD55": "",
+      "Bitterness1": "30",
+      "Bitterness2": "15",
+      "Bitterness3": "",
+      "Bitterness4": "",
+      "Bitterness5": "",
+      "CalVal3": "",
+      "CalVal4": "",
+      "CalVal5": "",
+      "Color1": "20",
+      "Color2": "10",
+      "Color3": "",
+      "Color4": "",
+      "Color5": "",
+      "EAp3": "",
+      "EAp4": "",
+      "EAp5": "",
+      "ERp1": "4.56",
+      "ERp2": "2",
+      "ERp3": "",
+      "ERp4": "",
+      "ERp5": "",
+      "Energy3": "",
+      "Energy4": "",
+      "Energy5": "",
+      "FRZPdg3": "",
+      "FRZPdg4": "",
+      "FRZPdg5": "",
+      "OEpP3": "",
+      "OEpP4": "",
+      "OEpP5": "",
+      "RDFpASBC3": "",
+      "RDFpASBC4": "",
+      "RDFpASBC5": "",
+      "RDFpClassic3": "",
+      "RDFpClassic4": "",
+      "RDFpClassic5": "",
+      "SGA3": "",
+      "SGA4": "",
+      "SGA5": "",
+      "SGBeer3": "",
+      "SGBeer4": "",
+      "SGBeer5": "",
+      "SGE3": "",
+      "SGE4": "",
+      "SGE5": "",
+      "TMXDdg3": "",
+      "TMXDdg4": "",
+      "TMXDdg5": "",
+      "beername1": "",
+      "beername2": "",
+      "beername3": "",
+      "beername4": "",
+      "beername5": "",
+      "beersShown": "5",
+      "calculate": "Calculate",
+      "delete1": "Delete",
+      "delete2": "Delete",
+      "delete3": "Delete",
+      "delete4": "Delete",
+      "delete5": "Delete",
+      "docId": "",
+      "fewDecimals": "0",
+      "fewDecimalsButton": "Decimals",
+      "freerun": "0",
+      "fromform": "yes",
+      "hl1": "100",
+      "hl2": "100",
+      "hl3": "",
+      "hl4": "",
+      "hl5": "",
+      "newrow": "New col",
+      "pAmas1": "3.45",
+      "pAmas2": "1.5",
+      "pAmas3": "",
+      "pAmas4": "",
+      "pAmas5": "",
+      "pAvol3": "",
+      "pAvol4": "",
+      "pAvol5": "",
+      "target_ADFp": "",
+      "target_BOD5": "",
+      "target_Bitterness": "",
+      "target_CalVal": "",
+      "target_Color": "",
+      "target_EAp": "",
+      "target_ERp": "",
+      "target_Energy": "",
+      "target_FRZPdg": "",
+      "target_OEpP": "",
+      "target_RDFpASBC": "",
+      "target_RDFpClassic": "",
+      "target_SGA": "",
+      "target_SGBeer": "",
+      "target_SGE": "",
+      "target_TMXDdg": "",
+      "target_pAmas": "",
+      "target_pAvol": "",
+      "totalbeername": ""
+    },
+    "initial_values": {
+      "ADFp1": "",
+      "ADFp2": "",
+      "ADFp3": "",
+      "ADFp4": "",
+      "ADFp5": "",
+      "BOD51": "",
+      "BOD52": "",
+      "BOD53": "",
+      "BOD54": "",
+      "BOD55": "",
+      "Bitterness1": "",
+      "Bitterness2": "",
+      "Bitterness3": "",
+      "Bitterness4": "",
+      "Bitterness5": "",
+      "CalVal1": "",
+      "CalVal2": "",
+      "CalVal3": "",
+      "CalVal4": "",
+      "CalVal5": "",
+      "Color1": "",
+      "Color2": "",
+      "Color3": "",
+      "Color4": "",
+      "Color5": "",
+      "EAp1": "",
+      "EAp2": "",
+      "EAp3": "",
+      "EAp4": "",
+      "EAp5": "",
+      "ERp1": "",
+      "ERp2": "",
+      "ERp3": "",
+      "ERp4": "",
+      "ERp5": "",
+      "Energy1": "",
+      "Energy2": "",
+      "Energy3": "",
+      "Energy4": "",
+      "Energy5": "",
+      "FRZPdg1": "",
+      "FRZPdg2": "",
+      "FRZPdg3": "",
+      "FRZPdg4": "",
+      "FRZPdg5": "",
+      "OEpP1": "",
+      "OEpP2": "",
+      "OEpP3": "",
+      "OEpP4": "",
+      "OEpP5": "",
+      "RDFpASBC1": "",
+      "RDFpASBC2": "",
+      "RDFpASBC3": "",
+      "RDFpASBC4": "",
+      "RDFpASBC5": "",
+      "RDFpClassic1": "",
+      "RDFpClassic2": "",
+      "RDFpClassic3": "",
+      "RDFpClassic4": "",
+      "RDFpClassic5": "",
+      "SGA1": "",
+      "SGA2": "",
+      "SGA3": "",
+      "SGA4": "",
+      "SGA5": "",
+      "SGBeer1": "",
+      "SGBeer2": "",
+      "SGBeer3": "",
+      "SGBeer4": "",
+      "SGBeer5": "",
+      "SGE1": "",
+      "SGE2": "",
+      "SGE3": "",
+      "SGE4": "",
+      "SGE5": "",
+      "TMXDdg1": "",
+      "TMXDdg2": "",
+      "TMXDdg3": "",
+      "TMXDdg4": "",
+      "TMXDdg5": "",
+      "beername1": "",
+      "beername2": "",
+      "beername3": "",
+      "beername4": "",
+      "beername5": "",
+      "beersShown": "5",
+      "calculate": "Calculate",
+      "delete1": "Delete",
+      "delete2": "Delete",
+      "delete3": "Delete",
+      "delete4": "Delete",
+      "delete5": "Delete",
+      "docId": "",
+      "fewDecimals": "0",
+      "fewDecimalsButton": "Decimals",
+      "freerun": "0",
+      "fromform": "yes",
+      "hl1": "",
+      "hl2": "",
+      "hl3": "",
+      "hl4": "",
+      "hl5": "",
+      "newrow": "New col",
+      "pAmas1": "",
+      "pAmas2": "",
+      "pAmas3": "",
+      "pAmas4": "",
+      "pAmas5": "",
+      "pAvol1": "",
+      "pAvol2": "",
+      "pAvol3": "",
+      "pAvol4": "",
+      "pAvol5": "",
+      "target_ADFp": "",
+      "target_BOD5": "",
+      "target_Bitterness": "",
+      "target_CalVal": "",
+      "target_Color": "",
+      "target_EAp": "",
+      "target_ERp": "",
+      "target_Energy": "",
+      "target_FRZPdg": "",
+      "target_OEpP": "",
+      "target_RDFpASBC": "",
+      "target_RDFpClassic": "",
+      "target_SGA": "",
+      "target_SGBeer": "",
+      "target_SGE": "",
+      "target_TMXDdg": "",
+      "target_pAmas": "",
+      "target_pAvol": "",
+      "totalbeername": ""
+    },
+    "selected_variable_component": null,
+    "submitted_fields": {
+      "Bitterness1": "30",
+      "Bitterness2": "15",
+      "Color1": "20",
+      "Color2": "10",
+      "ERp1": "4.56",
+      "ERp2": "2.00",
+      "hl1": "100",
+      "hl2": "100",
+      "pAmas1": "3.45",
+      "pAmas2": "1.50"
+    },
+    "url": "http://beercalc.com/default.asp"
+  },
+  "same_composition_asymmetric_volume": {
+    "description": "Two beers with identical composition but strongly asymmetric volumes to validate basic aggregation of color and bitterness.",
+    "errors": [
+      "Less than 2 yellow numbers: Calc No. 3, 4, 5"
+    ],
+    "final_table": {
+      "A%mas": {
+        "unit": "g/100 g",
+        "values": {
+          "calc_1": "3.45",
+          "calc_2": "3.45",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "3.45000000"
+        }
+      },
+      "A%vol": {
+        "unit": "ml/100 ml",
+        "values": {
+          "calc_1": "4.41252221",
+          "calc_2": "4.41252221",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "4.41252221"
+        }
+      },
+      "ADF%": {
+        "unit": "%",
+        "values": {
+          "calc_1": "73.5174090",
+          "calc_2": "73.5174090",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "73.5174090"
+        }
+      },
+      "BOD5": {
+        "unit": "g/liter",
+        "values": {
+          "calc_1": "112.154428",
+          "calc_2": "112.154428",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "112.154428"
+        }
+      },
+      "Beer sample:": {
+        "unit": "",
+        "values": {
+          "calc_1": "",
+          "calc_2": "",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "for blending",
+          "total_blend": ""
+        }
+      },
+      "Bitterness": {
+        "unit": "",
+        "values": {
+          "calc_1": "30",
+          "calc_2": "15",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "29.8514851"
+        }
+      },
+      "CalVal": {
+        "unit": "kCal/100 ml",
+        "values": {
+          "calc_1": "42.8139000",
+          "calc_2": "42.8139000",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "42.8139000"
+        }
+      },
+      "Color": {
+        "unit": "",
+        "values": {
+          "calc_1": "20",
+          "calc_2": "10",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "19.9009900"
+        }
+      },
+      "Doc. id:": {
+        "unit": "",
+        "values": {
+          "calc_1": "Calc No. 1",
+          "calc_2": "Calc No. 2",
+          "calc_3": "Calc No. 3",
+          "calc_4": "Calc No. 4",
+          "calc_5": "Calc No. 5",
+          "target": "Target",
+          "total_blend": "Total Blend"
+        }
+      },
+      "EA%": {
+        "unit": "%P",
+        "values": {
+          "calc_1": "2.98572873",
+          "calc_2": "2.98572873",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "2.98572873"
+        }
+      },
+      "ER%": {
+        "unit": "%P",
+        "values": {
+          "calc_1": "4.56",
+          "calc_2": "4.56",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "4.56000000"
+        }
+      },
+      "Energy": {
+        "unit": "kJ/100 ml",
+        "values": {
+          "calc_1": "177.486930",
+          "calc_2": "177.486930",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "177.486930"
+        }
+      },
+      "FRZP\u00b0": {
+        "unit": "\u00b0C",
+        "values": {
+          "calc_1": "-2.0984223",
+          "calc_2": "-2.0984223",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "-2.0984223"
+        }
+      },
+      "OE%P": {
+        "unit": "%P",
+        "values": {
+          "calc_1": "11.2745850",
+          "calc_2": "11.2745850",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "11.2745850"
+        }
+      },
+      "RDF%ASBC": {
+        "unit": "%",
+        "values": {
+          "calc_1": "60.9898698",
+          "calc_2": "60.9898698",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "60.9898698"
+        }
+      },
+      "RDF%Classic": {
+        "unit": "%",
+        "values": {
+          "calc_1": "59.5545244",
+          "calc_2": "59.5545244",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "59.5545244"
+        }
+      },
+      "SGA": {
+        "unit": "",
+        "values": {
+          "calc_1": "0.99373352",
+          "calc_2": "0.99373352",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "0.99373352"
+        }
+      },
+      "SGBeer": {
+        "unit": "",
+        "values": {
+          "calc_1": "1.01168263",
+          "calc_2": "1.01168263",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1.01168263"
+        }
+      },
+      "SGE": {
+        "unit": "",
+        "values": {
+          "calc_1": "1.01792663",
+          "calc_2": "1.01792663",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1.01792663"
+        }
+      },
+      "TMXD\u00b0": {
+        "unit": "\u00b0C",
+        "values": {
+          "calc_1": "1.86400000",
+          "calc_2": "1.86400000",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1.86400000"
+        }
+      },
+      "hl beer": {
+        "unit": "hl",
+        "values": {
+          "calc_1": "100",
+          "calc_2": "1",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "Variable [checked:0]",
+          "total_blend": "101.000000"
+        }
+      },
+      "kgAlcohol": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "349.030507",
+          "calc_2": "3.49030507",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "352.520812"
+        }
+      },
+      "kgBOD5": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "1121.54428",
+          "calc_2": "11.2154428",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1132.75972"
+        }
+      },
+      "kgBeer": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "10116.8263",
+          "calc_2": "101.168263",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "10217.9945"
+        }
+      },
+      "kgER": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "461.327279",
+          "calc_2": "4.61327279",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "465.940552"
+        }
+      },
+      "kgOE": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "1140.63019",
+          "calc_2": "11.4063019",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1152.03649"
+        }
+      }
+    },
+    "final_values": {
+      "ADFp3": "",
+      "ADFp4": "",
+      "ADFp5": "",
+      "BOD53": "",
+      "BOD54": "",
+      "BOD55": "",
+      "Bitterness1": "30",
+      "Bitterness2": "15",
+      "Bitterness3": "",
+      "Bitterness4": "",
+      "Bitterness5": "",
+      "CalVal3": "",
+      "CalVal4": "",
+      "CalVal5": "",
+      "Color1": "20",
+      "Color2": "10",
+      "Color3": "",
+      "Color4": "",
+      "Color5": "",
+      "EAp3": "",
+      "EAp4": "",
+      "EAp5": "",
+      "ERp1": "4.56",
+      "ERp2": "4.56",
+      "ERp3": "",
+      "ERp4": "",
+      "ERp5": "",
+      "Energy3": "",
+      "Energy4": "",
+      "Energy5": "",
+      "FRZPdg3": "",
+      "FRZPdg4": "",
+      "FRZPdg5": "",
+      "OEpP3": "",
+      "OEpP4": "",
+      "OEpP5": "",
+      "RDFpASBC3": "",
+      "RDFpASBC4": "",
+      "RDFpASBC5": "",
+      "RDFpClassic3": "",
+      "RDFpClassic4": "",
+      "RDFpClassic5": "",
+      "SGA3": "",
+      "SGA4": "",
+      "SGA5": "",
+      "SGBeer3": "",
+      "SGBeer4": "",
+      "SGBeer5": "",
+      "SGE3": "",
+      "SGE4": "",
+      "SGE5": "",
+      "TMXDdg3": "",
+      "TMXDdg4": "",
+      "TMXDdg5": "",
+      "beername1": "",
+      "beername2": "",
+      "beername3": "",
+      "beername4": "",
+      "beername5": "",
+      "beersShown": "5",
+      "calculate": "Calculate",
+      "delete1": "Delete",
+      "delete2": "Delete",
+      "delete3": "Delete",
+      "delete4": "Delete",
+      "delete5": "Delete",
+      "docId": "",
+      "fewDecimals": "0",
+      "fewDecimalsButton": "Decimals",
+      "freerun": "0",
+      "fromform": "yes",
+      "hl1": "100",
+      "hl2": "1",
+      "hl3": "",
+      "hl4": "",
+      "hl5": "",
+      "newrow": "New col",
+      "pAmas1": "3.45",
+      "pAmas2": "3.45",
+      "pAmas3": "",
+      "pAmas4": "",
+      "pAmas5": "",
+      "pAvol3": "",
+      "pAvol4": "",
+      "pAvol5": "",
+      "target_ADFp": "",
+      "target_BOD5": "",
+      "target_Bitterness": "",
+      "target_CalVal": "",
+      "target_Color": "",
+      "target_EAp": "",
+      "target_ERp": "",
+      "target_Energy": "",
+      "target_FRZPdg": "",
+      "target_OEpP": "",
+      "target_RDFpASBC": "",
+      "target_RDFpClassic": "",
+      "target_SGA": "",
+      "target_SGBeer": "",
+      "target_SGE": "",
+      "target_TMXDdg": "",
+      "target_pAmas": "",
+      "target_pAvol": "",
+      "totalbeername": ""
+    },
+    "initial_values": {
+      "ADFp1": "",
+      "ADFp2": "",
+      "ADFp3": "",
+      "ADFp4": "",
+      "ADFp5": "",
+      "BOD51": "",
+      "BOD52": "",
+      "BOD53": "",
+      "BOD54": "",
+      "BOD55": "",
+      "Bitterness1": "",
+      "Bitterness2": "",
+      "Bitterness3": "",
+      "Bitterness4": "",
+      "Bitterness5": "",
+      "CalVal1": "",
+      "CalVal2": "",
+      "CalVal3": "",
+      "CalVal4": "",
+      "CalVal5": "",
+      "Color1": "",
+      "Color2": "",
+      "Color3": "",
+      "Color4": "",
+      "Color5": "",
+      "EAp1": "",
+      "EAp2": "",
+      "EAp3": "",
+      "EAp4": "",
+      "EAp5": "",
+      "ERp1": "",
+      "ERp2": "",
+      "ERp3": "",
+      "ERp4": "",
+      "ERp5": "",
+      "Energy1": "",
+      "Energy2": "",
+      "Energy3": "",
+      "Energy4": "",
+      "Energy5": "",
+      "FRZPdg1": "",
+      "FRZPdg2": "",
+      "FRZPdg3": "",
+      "FRZPdg4": "",
+      "FRZPdg5": "",
+      "OEpP1": "",
+      "OEpP2": "",
+      "OEpP3": "",
+      "OEpP4": "",
+      "OEpP5": "",
+      "RDFpASBC1": "",
+      "RDFpASBC2": "",
+      "RDFpASBC3": "",
+      "RDFpASBC4": "",
+      "RDFpASBC5": "",
+      "RDFpClassic1": "",
+      "RDFpClassic2": "",
+      "RDFpClassic3": "",
+      "RDFpClassic4": "",
+      "RDFpClassic5": "",
+      "SGA1": "",
+      "SGA2": "",
+      "SGA3": "",
+      "SGA4": "",
+      "SGA5": "",
+      "SGBeer1": "",
+      "SGBeer2": "",
+      "SGBeer3": "",
+      "SGBeer4": "",
+      "SGBeer5": "",
+      "SGE1": "",
+      "SGE2": "",
+      "SGE3": "",
+      "SGE4": "",
+      "SGE5": "",
+      "TMXDdg1": "",
+      "TMXDdg2": "",
+      "TMXDdg3": "",
+      "TMXDdg4": "",
+      "TMXDdg5": "",
+      "beername1": "",
+      "beername2": "",
+      "beername3": "",
+      "beername4": "",
+      "beername5": "",
+      "beersShown": "5",
+      "calculate": "Calculate",
+      "delete1": "Delete",
+      "delete2": "Delete",
+      "delete3": "Delete",
+      "delete4": "Delete",
+      "delete5": "Delete",
+      "docId": "",
+      "fewDecimals": "0",
+      "fewDecimalsButton": "Decimals",
+      "freerun": "0",
+      "fromform": "yes",
+      "hl1": "",
+      "hl2": "",
+      "hl3": "",
+      "hl4": "",
+      "hl5": "",
+      "newrow": "New col",
+      "pAmas1": "",
+      "pAmas2": "",
+      "pAmas3": "",
+      "pAmas4": "",
+      "pAmas5": "",
+      "pAvol1": "",
+      "pAvol2": "",
+      "pAvol3": "",
+      "pAvol4": "",
+      "pAvol5": "",
+      "target_ADFp": "",
+      "target_BOD5": "",
+      "target_Bitterness": "",
+      "target_CalVal": "",
+      "target_Color": "",
+      "target_EAp": "",
+      "target_ERp": "",
+      "target_Energy": "",
+      "target_FRZPdg": "",
+      "target_OEpP": "",
+      "target_RDFpASBC": "",
+      "target_RDFpClassic": "",
+      "target_SGA": "",
+      "target_SGBeer": "",
+      "target_SGE": "",
+      "target_TMXDdg": "",
+      "target_pAmas": "",
+      "target_pAvol": "",
+      "totalbeername": ""
+    },
+    "selected_variable_component": null,
+    "submitted_fields": {
+      "Bitterness1": "30",
+      "Bitterness2": "15",
+      "Color1": "20",
+      "Color2": "10",
+      "ERp1": "4.56",
+      "ERp2": "4.56",
+      "hl1": "100",
+      "hl2": "1",
+      "pAmas1": "3.45",
+      "pAmas2": "3.45"
+    },
+    "url": "http://beercalc.com/default.asp"
+  },
+  "three_component_blend": {
+    "description": "Three-beer blend to confirm aggregate multi-component behavior.",
+    "errors": [
+      "Less than 2 yellow numbers: Calc No. 4, 5"
+    ],
+    "final_table": {
+      "A%mas": {
+        "unit": "g/100 g",
+        "values": {
+          "calc_1": "3.45",
+          "calc_2": "1.5",
+          "calc_3": "2",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "2.68831076"
+        }
+      },
+      "A%vol": {
+        "unit": "ml/100 ml",
+        "values": {
+          "calc_1": "4.41252221",
+          "calc_2": "1.90581984",
+          "calc_3": "2.54875949",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "3.42997328"
+        }
+      },
+      "ADF%": {
+        "unit": "%",
+        "values": {
+          "calc_1": "73.5174090",
+          "calc_2": "74.4526129",
+          "calc_3": "70.5343128",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "73.4983715"
+        }
+      },
+      "BOD5": {
+        "unit": "g/liter",
+        "values": {
+          "calc_1": "112.154428",
+          "calc_2": "48.6169877",
+          "calc_3": "68.4052129",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "87.7485187"
+        }
+      },
+      "Beer sample:": {
+        "unit": "",
+        "values": {
+          "calc_1": "",
+          "calc_2": "",
+          "calc_3": "",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "for blending",
+          "total_blend": ""
+        }
+      },
+      "Bitterness": {
+        "unit": "",
+        "values": {
+          "calc_1": "30",
+          "calc_2": "15",
+          "calc_3": "5",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "22.1652179"
+        }
+      },
+      "CalVal": {
+        "unit": "kCal/100 ml",
+        "values": {
+          "calc_1": "42.8139000",
+          "calc_2": "18.6850000",
+          "calc_3": "26.2600000",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "33.5869745"
+        }
+      },
+      "Color": {
+        "unit": "",
+        "values": {
+          "calc_1": "20",
+          "calc_2": "10",
+          "calc_3": "40",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "19.9994376"
+        }
+      },
+      "Doc. id:": {
+        "unit": "",
+        "values": {
+          "calc_1": "Calc No. 1",
+          "calc_2": "Calc No. 2",
+          "calc_3": "Calc No. 3",
+          "calc_4": "Calc No. 4",
+          "calc_5": "Calc No. 5",
+          "target": "Target",
+          "total_blend": "Total Blend"
+        }
+      },
+      "EA%": {
+        "unit": "%P",
+        "values": {
+          "calc_1": "2.98572873",
+          "calc_2": "1.28226420",
+          "calc_3": "2.05782208",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "2.36096417"
+        }
+      },
+      "ER%": {
+        "unit": "%P",
+        "values": {
+          "calc_1": "4.56",
+          "calc_2": "2",
+          "calc_3": "3",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "3.60906373"
+        }
+      },
+      "Energy": {
+        "unit": "kJ/100 ml",
+        "values": {
+          "calc_1": "177.486930",
+          "calc_2": "77.4595000",
+          "calc_3": "108.862000",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "139.236299"
+        }
+      },
+      "FRZP\u00b0": {
+        "unit": "\u00b0C",
+        "values": {
+          "calc_1": "-2.0984223",
+          "calc_2": "-1.0231429",
+          "calc_3": "-1.3153432",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "-1.6829631"
+        }
+      },
+      "OE%P": {
+        "unit": "%P",
+        "values": {
+          "calc_1": "11.2745850",
+          "calc_2": "5.01945132",
+          "calc_3": "6.98403062",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "8.90902864"
+        }
+      },
+      "RDF%ASBC": {
+        "unit": "%",
+        "values": {
+          "calc_1": "60.9898698",
+          "calc_2": "60.7811926",
+          "calc_3": "57.9411479",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "60.6182484"
+        }
+      },
+      "RDF%Classic": {
+        "unit": "%",
+        "values": {
+          "calc_1": "59.5545244",
+          "calc_2": "60.1538091",
+          "calc_3": "57.0440451",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "59.4891500"
+        }
+      },
+      "SGA": {
+        "unit": "",
+        "values": {
+          "calc_1": "0.99373352",
+          "calc_2": "0.99717940",
+          "calc_3": "0.99627400",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "0.99505174"
+        }
+      },
+      "SGBeer": {
+        "unit": "",
+        "values": {
+          "calc_1": "1.01168263",
+          "calc_2": "1.00500233",
+          "calc_3": "1.00803437",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1.00922441"
+        }
+      },
+      "SGE": {
+        "unit": "",
+        "values": {
+          "calc_1": "1.01792663",
+          "calc_2": "1.00780792",
+          "calc_3": "1.01173899",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1.01414635"
+        }
+      },
+      "TMXD\u00b0": {
+        "unit": "\u00b0C",
+        "values": {
+          "calc_1": "1.86400000",
+          "calc_2": "3.06000000",
+          "calc_3": "2.53000000",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "2.29930315"
+        }
+      },
+      "hl beer": {
+        "unit": "hl",
+        "values": {
+          "calc_1": "100",
+          "calc_2": "50",
+          "calc_3": "25",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "Variable [checked:0]",
+          "total_blend": "175.004920"
+        }
+      },
+      "kgAlcohol": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "349.030507",
+          "calc_2": "75.3751747",
+          "calc_3": "50.4017189",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "474.807401"
+        }
+      },
+      "kgBOD5": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "1121.54428",
+          "calc_2": "243.084938",
+          "calc_3": "171.013032",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1535.64225"
+        }
+      },
+      "kgBeer": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "10116.8263",
+          "calc_2": "5025.01165",
+          "calc_3": "2520.08594",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "17661.9239"
+        }
+      },
+      "kgER": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "461.327279",
+          "calc_2": "100.500233",
+          "calc_3": "75.6025784",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "637.430090"
+        }
+      },
+      "kgOE": {
+        "unit": "kg",
+        "values": {
+          "calc_1": "1140.63019",
+          "calc_2": "252.228014",
+          "calc_3": "176.003574",
+          "calc_4": "",
+          "calc_5": "",
+          "target": "",
+          "total_blend": "1573.50585"
+        }
+      }
+    },
+    "final_values": {
+      "ADFp4": "",
+      "ADFp5": "",
+      "BOD54": "",
+      "BOD55": "",
+      "Bitterness1": "30",
+      "Bitterness2": "15",
+      "Bitterness3": "5",
+      "Bitterness4": "",
+      "Bitterness5": "",
+      "CalVal4": "",
+      "CalVal5": "",
+      "Color1": "20",
+      "Color2": "10",
+      "Color3": "40",
+      "Color4": "",
+      "Color5": "",
+      "EAp4": "",
+      "EAp5": "",
+      "ERp1": "4.56",
+      "ERp2": "2",
+      "ERp3": "3",
+      "ERp4": "",
+      "ERp5": "",
+      "Energy4": "",
+      "Energy5": "",
+      "FRZPdg4": "",
+      "FRZPdg5": "",
+      "OEpP4": "",
+      "OEpP5": "",
+      "RDFpASBC4": "",
+      "RDFpASBC5": "",
+      "RDFpClassic4": "",
+      "RDFpClassic5": "",
+      "SGA4": "",
+      "SGA5": "",
+      "SGBeer4": "",
+      "SGBeer5": "",
+      "SGE4": "",
+      "SGE5": "",
+      "TMXDdg4": "",
+      "TMXDdg5": "",
+      "beername1": "",
+      "beername2": "",
+      "beername3": "",
+      "beername4": "",
+      "beername5": "",
+      "beersShown": "5",
+      "calculate": "Calculate",
+      "delete1": "Delete",
+      "delete2": "Delete",
+      "delete3": "Delete",
+      "delete4": "Delete",
+      "delete5": "Delete",
+      "docId": "",
+      "fewDecimals": "0",
+      "fewDecimalsButton": "Decimals",
+      "freerun": "0",
+      "fromform": "yes",
+      "hl1": "100",
+      "hl2": "50",
+      "hl3": "25",
+      "hl4": "",
+      "hl5": "",
+      "newrow": "New col",
+      "pAmas1": "3.45",
+      "pAmas2": "1.5",
+      "pAmas3": "2",
+      "pAmas4": "",
+      "pAmas5": "",
+      "pAvol4": "",
+      "pAvol5": "",
+      "target_ADFp": "",
+      "target_BOD5": "",
+      "target_Bitterness": "",
+      "target_CalVal": "",
+      "target_Color": "",
+      "target_EAp": "",
+      "target_ERp": "",
+      "target_Energy": "",
+      "target_FRZPdg": "",
+      "target_OEpP": "",
+      "target_RDFpASBC": "",
+      "target_RDFpClassic": "",
+      "target_SGA": "",
+      "target_SGBeer": "",
+      "target_SGE": "",
+      "target_TMXDdg": "",
+      "target_pAmas": "",
+      "target_pAvol": "",
+      "totalbeername": ""
+    },
+    "initial_values": {
+      "ADFp1": "",
+      "ADFp2": "",
+      "ADFp3": "",
+      "ADFp4": "",
+      "ADFp5": "",
+      "BOD51": "",
+      "BOD52": "",
+      "BOD53": "",
+      "BOD54": "",
+      "BOD55": "",
+      "Bitterness1": "",
+      "Bitterness2": "",
+      "Bitterness3": "",
+      "Bitterness4": "",
+      "Bitterness5": "",
+      "CalVal1": "",
+      "CalVal2": "",
+      "CalVal3": "",
+      "CalVal4": "",
+      "CalVal5": "",
+      "Color1": "",
+      "Color2": "",
+      "Color3": "",
+      "Color4": "",
+      "Color5": "",
+      "EAp1": "",
+      "EAp2": "",
+      "EAp3": "",
+      "EAp4": "",
+      "EAp5": "",
+      "ERp1": "",
+      "ERp2": "",
+      "ERp3": "",
+      "ERp4": "",
+      "ERp5": "",
+      "Energy1": "",
+      "Energy2": "",
+      "Energy3": "",
+      "Energy4": "",
+      "Energy5": "",
+      "FRZPdg1": "",
+      "FRZPdg2": "",
+      "FRZPdg3": "",
+      "FRZPdg4": "",
+      "FRZPdg5": "",
+      "OEpP1": "",
+      "OEpP2": "",
+      "OEpP3": "",
+      "OEpP4": "",
+      "OEpP5": "",
+      "RDFpASBC1": "",
+      "RDFpASBC2": "",
+      "RDFpASBC3": "",
+      "RDFpASBC4": "",
+      "RDFpASBC5": "",
+      "RDFpClassic1": "",
+      "RDFpClassic2": "",
+      "RDFpClassic3": "",
+      "RDFpClassic4": "",
+      "RDFpClassic5": "",
+      "SGA1": "",
+      "SGA2": "",
+      "SGA3": "",
+      "SGA4": "",
+      "SGA5": "",
+      "SGBeer1": "",
+      "SGBeer2": "",
+      "SGBeer3": "",
+      "SGBeer4": "",
+      "SGBeer5": "",
+      "SGE1": "",
+      "SGE2": "",
+      "SGE3": "",
+      "SGE4": "",
+      "SGE5": "",
+      "TMXDdg1": "",
+      "TMXDdg2": "",
+      "TMXDdg3": "",
+      "TMXDdg4": "",
+      "TMXDdg5": "",
+      "beername1": "",
+      "beername2": "",
+      "beername3": "",
+      "beername4": "",
+      "beername5": "",
+      "beersShown": "5",
+      "calculate": "Calculate",
+      "delete1": "Delete",
+      "delete2": "Delete",
+      "delete3": "Delete",
+      "delete4": "Delete",
+      "delete5": "Delete",
+      "docId": "",
+      "fewDecimals": "0",
+      "fewDecimalsButton": "Decimals",
+      "freerun": "0",
+      "fromform": "yes",
+      "hl1": "",
+      "hl2": "",
+      "hl3": "",
+      "hl4": "",
+      "hl5": "",
+      "newrow": "New col",
+      "pAmas1": "",
+      "pAmas2": "",
+      "pAmas3": "",
+      "pAmas4": "",
+      "pAmas5": "",
+      "pAvol1": "",
+      "pAvol2": "",
+      "pAvol3": "",
+      "pAvol4": "",
+      "pAvol5": "",
+      "target_ADFp": "",
+      "target_BOD5": "",
+      "target_Bitterness": "",
+      "target_CalVal": "",
+      "target_Color": "",
+      "target_EAp": "",
+      "target_ERp": "",
+      "target_Energy": "",
+      "target_FRZPdg": "",
+      "target_OEpP": "",
+      "target_RDFpASBC": "",
+      "target_RDFpClassic": "",
+      "target_SGA": "",
+      "target_SGBeer": "",
+      "target_SGE": "",
+      "target_TMXDdg": "",
+      "target_pAmas": "",
+      "target_pAvol": "",
+      "totalbeername": ""
+    },
+    "selected_variable_component": null,
+    "submitted_fields": {
+      "Bitterness1": "30",
+      "Bitterness2": "15",
+      "Bitterness3": "5",
+      "Color1": "20",
+      "Color2": "10",
+      "Color3": "40",
+      "ERp1": "4.56",
+      "ERp2": "2.00",
+      "ERp3": "3.00",
+      "hl1": "100",
+      "hl2": "50",
+      "hl3": "25",
+      "pAmas1": "3.45",
+      "pAmas2": "1.50",
+      "pAmas3": "2.00"
+    },
+    "url": "http://beercalc.com/default.asp"
+  }
+}
