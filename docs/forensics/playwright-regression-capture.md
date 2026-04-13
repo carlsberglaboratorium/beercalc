@@ -96,6 +96,9 @@ Single-beer input-pair compatibility is documented separately in:
 Raw matrix output:
 - `test_data/forensics/single_beer_solver_matrix.json`
 
+Related formatting/blend follow-up:
+- [decimals-and-blends.md](decimals-and-blends.md)
+
 ## Regeneration
 
 Expected setup commands:

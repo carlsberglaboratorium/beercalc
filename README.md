@@ -20,4 +20,5 @@ See:
 - [docs/forensics/source-matrix.md](docs/forensics/source-matrix.md)
 - [docs/forensics/playwright-regression-capture.md](docs/forensics/playwright-regression-capture.md)
 - [docs/forensics/single-beer-solver-matrix.md](docs/forensics/single-beer-solver-matrix.md)
+- [docs/forensics/decimals-and-blends.md](docs/forensics/decimals-and-blends.md)
 - [tasks.md](tasks.md)
