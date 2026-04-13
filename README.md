@@ -15,6 +15,7 @@ Current non-goals:
 
 Static clone:
 - [docs/index.html](docs/index.html)
+- [docs/mobile.html](docs/mobile.html)
 
 See:
 - [docs/forensics/beercalc-formulas.md](docs/forensics/beercalc-formulas.md)
