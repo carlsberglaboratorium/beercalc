@@ -16,6 +16,7 @@
 - [DONE] 2026-04-13 Recover evidence-backed equations for total `hl beer`, blend `Color`, and blend `Bitterness`, plus first successful target-blend paths.
 - [DONE] 2026-04-13 Confirm that blended `OE%P`, `ER%`, and `A%mas` totals are derived from total `kg*` rows and document repeated live composition-target failures.
 - [DONE] 2026-04-13 Create an initial static GitHub Pages clone with the legacy 5-column BeerCalc layout.
+- [DONE] 2026-04-13 Add Playwright comparison tests for supported scenarios between the live BeerCalc page and the local clone.
 - [PENDING] Recover the exact Sugar Table used by the legacy calculator.
 - [PENDING] Recover the exact Alcohol Table used by the legacy calculator.
 - [PENDING] Confirm the intended corrected form of the published Tabarie formula text.
