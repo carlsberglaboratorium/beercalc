@@ -19,4 +19,5 @@ See:
 - [docs/forensics/authoritative-sources.md](docs/forensics/authoritative-sources.md)
 - [docs/forensics/source-matrix.md](docs/forensics/source-matrix.md)
 - [docs/forensics/playwright-regression-capture.md](docs/forensics/playwright-regression-capture.md)
+- [docs/forensics/single-beer-solver-matrix.md](docs/forensics/single-beer-solver-matrix.md)
 - [tasks.md](tasks.md)

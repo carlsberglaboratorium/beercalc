@@ -1,0 +1,4163 @@
+{
+  "baseline_rows": {
+    "A%mas": "3.45",
+    "A%vol": "4.41252221",
+    "ADF%": "73.5174090",
+    "BOD5": "112.154428",
+    "CalVal": "42.8139000",
+    "Doc. id:": "Calc No. 1",
+    "EA%": "2.98572873",
+    "ER%": "4.56",
+    "Energy": "177.486930",
+    "FRZP\u00b0": "-2.0984223",
+    "OE%P": "11.2745850",
+    "RDF%ASBC": "60.9898698",
+    "RDF%Classic": "59.5545244",
+    "SGA": "0.99373352",
+    "SGBeer": "1.01168263",
+    "SGE": "1.01792663",
+    "TMXD\u00b0": "1.86400000"
+  },
+  "baseline_submitted_fields": {
+    "ERp1": "4.56",
+    "pAmas1": "3.45"
+  },
+  "pair_fields": [
+    "OEpP1",
+    "ERp1",
+    "EAp1",
+    "RDFpASBC1",
+    "RDFpClassic1",
+    "ADFp1",
+    "pAmas1",
+    "pAvol1",
+    "SGA1",
+    "SGE1",
+    "SGBeer1"
+  ],
+  "results": [
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "ERp1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ERp1": "4.56",
+        "OEpP1": "11.2745850"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "EAp1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "EAp1": "2.98572873",
+        "OEpP1": "11.2745850"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "RDFpASBC1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "OEpP1": "11.2745850",
+        "RDFpASBC1": "60.9898698"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "RDFpClassic1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "OEpP1": "11.2745850",
+        "RDFpClassic1": "59.5545244"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "ADFp1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "OEpP1": "11.2745850"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "pAmas1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "OEpP1": "11.2745850",
+        "pAmas1": "3.45"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "pAvol1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "OEpP1": "11.2745850",
+        "pAvol1": "4.41252221"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "SGA1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "OEpP1": "11.2745850",
+        "SGA1": "0.99373352"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "SGE1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "OEpP1": "11.2745850",
+        "SGE1": "1.01792663"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "OEpP1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.274585",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "OEpP1": "11.2745850",
+        "SGBeer1": "1.01168263"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ERp1",
+        "EAp1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "EAp1": "2.98572873",
+        "ERp1": "4.56"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ERp1",
+        "RDFpASBC1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ERp1": "4.56",
+        "RDFpASBC1": "60.9898698"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ERp1",
+        "RDFpClassic1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ERp1": "4.56",
+        "RDFpClassic1": "59.5545244"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ERp1",
+        "ADFp1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "ERp1": "4.56"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ERp1",
+        "pAmas1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ERp1": "4.56",
+        "pAmas1": "3.45"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ERp1",
+        "pAvol1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ERp1": "4.56",
+        "pAvol1": "4.41252221"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ERp1",
+        "SGA1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ERp1": "4.56",
+        "SGA1": "0.99373352"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [
+        "Invalid input: Calc No. 1"
+      ],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5",
+        "Invalid input: Calc No. 1"
+      ],
+      "pair": [
+        "ERp1",
+        "SGE1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ERp1": "4.56",
+        "SGE1": "1.01792663"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ERp1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ERp1": "4.56",
+        "SGBeer1": "1.01168263"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [
+        "Invalid input: Calc No. 1"
+      ],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5",
+        "Invalid input: Calc No. 1"
+      ],
+      "pair": [
+        "EAp1",
+        "RDFpASBC1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        }
+      },
+      "submitted_fields": {
+        "EAp1": "2.98572873",
+        "RDFpASBC1": "60.9898698"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [
+        "Invalid input: Calc No. 1"
+      ],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5",
+        "Invalid input: Calc No. 1"
+      ],
+      "pair": [
+        "EAp1",
+        "RDFpClassic1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        }
+      },
+      "submitted_fields": {
+        "EAp1": "2.98572873",
+        "RDFpClassic1": "59.5545244"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [
+        "Invalid input: Calc No. 1"
+      ],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5",
+        "Invalid input: Calc No. 1"
+      ],
+      "pair": [
+        "EAp1",
+        "ADFp1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "EAp1": "2.98572873"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "EAp1",
+        "pAmas1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "EAp1": "2.98572873",
+        "pAmas1": "3.45"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "EAp1",
+        "pAvol1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "EAp1": "2.98572873",
+        "pAvol1": "4.41252221"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "EAp1",
+        "SGA1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "EAp1": "2.98572873",
+        "SGA1": "0.99373352"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "EAp1",
+        "SGE1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "EAp1": "2.98572873",
+        "SGE1": "1.01792663"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [
+        "Invalid input: Calc No. 1"
+      ],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5",
+        "Invalid input: Calc No. 1"
+      ],
+      "pair": [
+        "EAp1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        }
+      },
+      "submitted_fields": {
+        "EAp1": "2.98572873",
+        "SGBeer1": "1.01168263"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [
+        "Invalid input: Calc No. 1"
+      ],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5",
+        "Invalid input: Calc No. 1"
+      ],
+      "pair": [
+        "RDFpASBC1",
+        "RDFpClassic1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        }
+      },
+      "submitted_fields": {
+        "RDFpASBC1": "60.9898698",
+        "RDFpClassic1": "59.5545244"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [
+        "Invalid input: Calc No. 1"
+      ],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5",
+        "Invalid input: Calc No. 1"
+      ],
+      "pair": [
+        "RDFpASBC1",
+        "ADFp1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "RDFpASBC1": "60.9898698"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpASBC1",
+        "pAmas1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpASBC1": "60.9898698",
+        "pAmas1": "3.45"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpASBC1",
+        "pAvol1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpASBC1": "60.9898698",
+        "pAvol1": "4.41252221"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpASBC1",
+        "SGA1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpASBC1": "60.9898698",
+        "SGA1": "0.99373352"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpASBC1",
+        "SGE1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpASBC1": "60.9898698",
+        "SGE1": "1.01792663"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpASBC1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpASBC1": "60.9898698",
+        "SGBeer1": "1.01168263"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [
+        "Invalid input: Calc No. 1"
+      ],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5",
+        "Invalid input: Calc No. 1"
+      ],
+      "pair": [
+        "RDFpClassic1",
+        "ADFp1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "RDFpClassic1": "59.5545244"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpClassic1",
+        "pAmas1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpClassic1": "59.5545244",
+        "pAmas1": "3.45"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpClassic1",
+        "pAvol1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpClassic1": "59.5545244",
+        "pAvol1": "4.41252221"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpClassic1",
+        "SGA1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpClassic1": "59.5545244",
+        "SGA1": "0.99373352"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpClassic1",
+        "SGE1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpClassic1": "59.5545244",
+        "SGE1": "1.01792663"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "RDFpClassic1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "RDFpClassic1": "59.5545244",
+        "SGBeer1": "1.01168263"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ADFp1",
+        "pAmas1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "pAmas1": "3.45"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ADFp1",
+        "pAvol1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "pAvol1": "4.41252221"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ADFp1",
+        "SGA1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "SGA1": "0.99373352"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ADFp1",
+        "SGE1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "SGE1": "1.01792663"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "ADFp1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.517409",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "ADFp1": "73.5174090",
+        "SGBeer1": "1.01168263"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "pAmas1",
+        "pAvol1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.13",
+          "match": false
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "19.5179380",
+          "match": false
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "27.0371466",
+          "match": false
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "28.2473000",
+          "match": false
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "33.5940276",
+          "match": false
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "18.6319003",
+          "match": false
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "15.9156615",
+          "match": false
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99428363",
+          "match": false
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.11511344",
+          "match": false
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.12080424",
+          "match": false
+        }
+      },
+      "submitted_fields": {
+        "pAmas1": "3.45",
+        "pAvol1": "4.41252221"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [
+        "Invalid input: Calc No. 1"
+      ],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5",
+        "Invalid input: Calc No. 1"
+      ],
+      "pair": [
+        "pAmas1",
+        "SGA1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": null,
+          "match": false,
+          "reason": "missing"
+        }
+      },
+      "submitted_fields": {
+        "SGA1": "0.99373352",
+        "pAmas1": "3.45"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "pAmas1",
+        "SGE1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "SGE1": "1.01792663",
+        "pAmas1": "3.45"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "pAmas1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "SGBeer1": "1.01168263",
+        "pAmas1": "3.45"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": false,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "pAvol1",
+        "SGA1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.13000000",
+          "match": false
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "19.5179380",
+          "match": false
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "27.0371466",
+          "match": false
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "28.2473000",
+          "match": false
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "33.5940276",
+          "match": false
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "18.6319003",
+          "match": false
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "15.9156615",
+          "match": false
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99428363",
+          "match": false
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.11511344",
+          "match": false
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.12080424",
+          "match": false
+        }
+      },
+      "submitted_fields": {
+        "SGA1": "0.99373352",
+        "pAvol1": "4.41252221"
+      },
+      "success": false
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "pAvol1",
+        "SGE1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "SGE1": "1.01792663",
+        "pAvol1": "4.41252221"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "pAvol1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "SGBeer1": "1.01168263",
+        "pAvol1": "4.41252221"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "SGA1",
+        "SGE1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "SGA1": "0.99373352",
+        "SGE1": "1.01792663"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "SGA1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "SGA1": "0.99373352",
+        "SGBeer1": "1.01168263"
+      },
+      "success": true
+    },
+    {
+      "baseline_match": true,
+      "critical_errors": [],
+      "errors": [
+        "Less than 2 yellow numbers: Calc No. 2, 3, 4, 5"
+      ],
+      "pair": [
+        "SGE1",
+        "SGBeer1"
+      ],
+      "row_comparison": {
+        "A%mas": {
+          "baseline": "3.45",
+          "candidate": "3.45000000",
+          "match": true
+        },
+        "A%vol": {
+          "baseline": "4.41252221",
+          "candidate": "4.41252221",
+          "match": true
+        },
+        "ADF%": {
+          "baseline": "73.5174090",
+          "candidate": "73.5174090",
+          "match": true
+        },
+        "EA%": {
+          "baseline": "2.98572873",
+          "candidate": "2.98572873",
+          "match": true
+        },
+        "ER%": {
+          "baseline": "4.56",
+          "candidate": "4.56000000",
+          "match": true
+        },
+        "OE%P": {
+          "baseline": "11.2745850",
+          "candidate": "11.2745850",
+          "match": true
+        },
+        "RDF%ASBC": {
+          "baseline": "60.9898698",
+          "candidate": "60.9898698",
+          "match": true
+        },
+        "RDF%Classic": {
+          "baseline": "59.5545244",
+          "candidate": "59.5545244",
+          "match": true
+        },
+        "SGA": {
+          "baseline": "0.99373352",
+          "candidate": "0.99373352",
+          "match": true
+        },
+        "SGBeer": {
+          "baseline": "1.01168263",
+          "candidate": "1.01168263",
+          "match": true
+        },
+        "SGE": {
+          "baseline": "1.01792663",
+          "candidate": "1.01792663",
+          "match": true
+        }
+      },
+      "submitted_fields": {
+        "SGBeer1": "1.01168263",
+        "SGE1": "1.01792663"
+      },
+      "success": true
+    }
+  ]
+}

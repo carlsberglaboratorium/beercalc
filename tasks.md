@@ -10,6 +10,7 @@
 - [DONE] 2026-04-13 Set up a UV-managed Python environment with Playwright-based BeerCalc capture tooling.
 - [DONE] 2026-04-13 Capture initial live regression vectors from the BeerCalc calculator and document the observed outputs/errors.
 - [DONE] 2026-04-13 Expand `.gitignore` to cover Python build/cache artifacts and `.DS_Store`.
+- [DONE] 2026-04-13 Probe single-beer solver-path compatibility across verified input-pair combinations.
 - [PENDING] Recover the exact Sugar Table used by the legacy calculator.
 - [PENDING] Recover the exact Alcohol Table used by the legacy calculator.
 - [PENDING] Confirm the intended corrected form of the published Tabarie formula text.

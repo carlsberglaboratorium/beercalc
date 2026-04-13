@@ -88,6 +88,14 @@ Each fixture currently records:
 The row/column table is the primary forensic artifact because it captures
 calculated values even when the server renders them as plain text.
 
+## Related solver-path probe
+
+Single-beer input-pair compatibility is documented separately in:
+- [single-beer-solver-matrix.md](single-beer-solver-matrix.md)
+
+Raw matrix output:
+- `test_data/forensics/single_beer_solver_matrix.json`
+
 ## Regeneration
 
 Expected setup commands:
