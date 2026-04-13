@@ -22,4 +22,5 @@ See:
 - [docs/forensics/single-beer-solver-matrix.md](docs/forensics/single-beer-solver-matrix.md)
 - [docs/forensics/decimals-and-blends.md](docs/forensics/decimals-and-blends.md)
 - [docs/forensics/blend-weighting.md](docs/forensics/blend-weighting.md)
+- [docs/forensics/blend-equations-and-targets.md](docs/forensics/blend-equations-and-targets.md)
 - [tasks.md](tasks.md)

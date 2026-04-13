@@ -100,14 +100,18 @@ Interpretation:
 
 ## What is still not fully locked down
 
-- the exact equation for `Color`
-- the exact equation for `Bitterness`
-- the exact relationship between entered `hl` and reported total `hl beer`
+- the exact composition-row blend equations beyond the already recovered
+  `Color`, `Bitterness`, and total `hl beer` behavior
 - whether `kgBeer` is the canonical weighting basis for all non-composition
-  blend rows
+  blend rows beyond bitterness
+- which target modes are reliably supported by the live site
 
 ## Next useful probes
 
-- compare the same two-beer blend before and after `Decimals`
-- run one more non-identical blend with strongly asymmetric volumes
-- try a target blend that does not use a water-like second beer
+- try a composition-target blend that does not rely on the current failing
+  source-beer setup
+- confirm whether target solving behaves differently for 3-component blends
+- recover the remaining mass-balance equations that underpin blend totals
+
+Follow-up exact-equation and target-solver results are tracked in:
+- [blend-equations-and-targets.md](blend-equations-and-targets.md)
