@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BeerCalc Mobile</title>
+    <link rel="stylesheet" href="mobile.css">
+  </head>
+  <body>
+    <main class="mobile-page">
+      <section class="intro-card">
+        <p class="eyebrow">Single Beer Concept</p>
+        <h1>BeerCalc Mobile</h1>
+        <p class="lede">
+          A modern minimal single-beer view built on the verified
+          <strong>ER% + A%mas</strong> calculation path.
+        </p>
+      </section>
+
+      <section class="input-card">
+        <div class="section-head">
+          <h2>Inputs</h2>
+          <button type="button" id="preset-button">Load Example</button>
+        </div>
+        <label class="field">
+          <span>Beer sample</span>
+          <input id="beername" type="text" value="Reference beer">
+        </label>
+        <div class="field-grid">
+          <label class="field">
+            <span>ER%</span>
+            <input id="er" inputmode="decimal" value="4.56">
+          </label>
+          <label class="field">
+            <span>A%mas</span>
+            <input id="amas" inputmode="decimal" value="3.45">
+          </label>
+        </div>
+        <label class="field">
+          <span>hl beer</span>
+          <input id="hl" inputmode="decimal" placeholder="Optional for mass rows">
+        </label>
+        <div class="action-row">
+          <button type="button" id="calculate-button" class="primary">Calculate</button>
+          <button type="button" id="clear-button">Clear</button>
+        </div>
+        <p id="status-message" class="status-message">
+          Enter ER% and A%mas to calculate a single beer. Add hl if you want the
+          batch mass rows.
+        </p>
+      </section>
+
+      <section class="result-card">
+        <div class="section-head">
+          <h2>Core</h2>
+        </div>
+        <div class="metric-grid metric-grid-2" id="core-metrics"></div>
+      </section>
+
+      <section class="result-card">
+        <div class="section-head">
+          <h2>Gravity</h2>
+        </div>
+        <div class="metric-grid metric-grid-3" id="gravity-metrics"></div>
+      </section>
+
+      <section class="result-card">
+        <div class="section-head">
+          <h2>Thermal And Energy</h2>
+        </div>
+        <div class="metric-grid metric-grid-2" id="thermal-metrics"></div>
+      </section>
+
+      <section class="result-card">
+        <div class="section-head">
+          <h2>Batch Mass</h2>
+        </div>
+        <div class="metric-grid metric-grid-2" id="mass-metrics"></div>
+      </section>
+
+      <section class="footnote-card">
+        <p>
+          This page is intentionally not a legacy clone. It shows what a clean,
+          mobile-first single-beer workflow could look like while staying on the
+          same verified calculation path as the comparison clone.
+        </p>
+      </section>
+    </main>
+
+    <script type="module" src="mobile.js"></script>
+  </body>
+</html>
