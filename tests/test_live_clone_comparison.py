@@ -79,6 +79,31 @@ SCENARIOS: tuple[Scenario, ...] = (
         ),
     ),
     Scenario(
+        name="single_beer_oe_sg_beer",
+        live_fields={"OEpP1": "11.2745850", "SGBeer1": "1.01168263", "hl1": "100"},
+        local_beers=[
+            {"beername": "Reference beer", "oe": "11.2745850", "sg_beer": "1.01168263", "hl": "100"},
+            {},
+            {},
+            {},
+            {},
+        ],
+        live_radio_value=None,
+        local_variable_index=0,
+        local_target={},
+        comparisons=(
+            Comparison("OE%P", "calc_1", 0.0001),
+            Comparison("ER%", "calc_1", 0.01),
+            Comparison("EA%", "calc_1", 0.02),
+            Comparison("A%mas", "calc_1", 0.01),
+            Comparison("A%vol", "calc_1", 0.02),
+            Comparison("SGA", "calc_1", 0.0002),
+            Comparison("SGE", "calc_1", 0.0002),
+            Comparison("SGBeer", "calc_1", 0.0002),
+            Comparison("kgBeer", "calc_1", 1.0),
+        ),
+    ),
+    Scenario(
         name="non_identical_blend",
         live_fields={
             "ERp1": "4.56",
