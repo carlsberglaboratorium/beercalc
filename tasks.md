@@ -18,6 +18,7 @@
 - [DONE] 2026-04-13 Create an initial static GitHub Pages clone with the legacy 5-column BeerCalc layout.
 - [DONE] 2026-04-13 Add Playwright comparison tests for supported scenarios between the live BeerCalc page and the local clone.
 - [DONE] 2026-04-13 Create a separate modern mobile-first single-beer page.
+- [DONE] 2026-04-14 Align the mobile page input fields with the regular calculator's supported single-beer inputs.
 - [PENDING] Recover the exact Sugar Table used by the legacy calculator.
 - [PENDING] Recover the exact Alcohol Table used by the legacy calculator.
 - [PENDING] Confirm the intended corrected form of the published Tabarie formula text.

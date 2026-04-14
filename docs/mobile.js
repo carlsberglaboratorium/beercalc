@@ -54,11 +54,14 @@ const elements = {
   er: document.getElementById("er"),
   amas: document.getElementById("amas"),
   hl: document.getElementById("hl"),
+  color: document.getElementById("color"),
+  bitterness: document.getElementById("bitterness"),
   status: document.getElementById("status-message"),
   core: document.getElementById("core-metrics"),
   gravity: document.getElementById("gravity-metrics"),
   thermal: document.getElementById("thermal-metrics"),
   mass: document.getElementById("mass-metrics"),
+  extra: document.getElementById("extra-metrics"),
 };
 
 document.getElementById("calculate-button").addEventListener("click", () => render());
@@ -67,6 +70,8 @@ document.getElementById("clear-button").addEventListener("click", () => {
   elements.er.value = "";
   elements.amas.value = "";
   elements.hl.value = "";
+  elements.color.value = "";
+  elements.bitterness.value = "";
   render("Cleared all inputs.", "success");
 });
 document.getElementById("preset-button").addEventListener("click", () => {
@@ -74,6 +79,8 @@ document.getElementById("preset-button").addEventListener("click", () => {
   elements.er.value = "4.56";
   elements.amas.value = "3.45";
   elements.hl.value = "100";
+  elements.color.value = "20";
+  elements.bitterness.value = "30";
   render("Loaded the standard single-beer example.", "success");
 });
 
@@ -85,12 +92,18 @@ function render(message = "", variant = "") {
     er: elements.er.value,
     amas: elements.amas.value,
     hl: elements.hl.value,
+    color: elements.color.value,
+    bitterness: elements.bitterness.value,
   });
 
   renderGroup(elements.core, GROUPS.core, result);
   renderGroup(elements.gravity, GROUPS.gravity, result);
   renderGroup(elements.thermal, GROUPS.thermal, result);
   renderGroup(elements.mass, GROUPS.mass, result);
+  renderGroup(elements.extra, [
+    ["Color", "color", "Input", 4],
+    ["Bitterness", "bitterness", "Input", 4],
+  ], result);
 
   if (message) {
     setStatus(message, variant);
@@ -131,12 +144,16 @@ function calculateBeer(beer) {
   const er = parseMaybeNumber(beer.er);
   const amas = parseMaybeNumber(beer.amas);
   const hl = parseMaybeNumber(beer.hl);
+  const color = parseMaybeNumber(beer.color);
+  const bitterness = parseMaybeNumber(beer.bitterness);
 
   const result = {
     beername: beer.beername ?? "",
     er,
     amas,
     hl,
+    color,
+    bitterness,
   };
 
   if (!Number.isFinite(er) || !Number.isFinite(amas)) {

@@ -40,6 +40,16 @@
           <span>hl beer</span>
           <input id="hl" inputmode="decimal" placeholder="Optional for mass rows">
         </label>
+        <div class="field-grid">
+          <label class="field">
+            <span>Color</span>
+            <input id="color" inputmode="decimal" placeholder="Same as regular page">
+          </label>
+          <label class="field">
+            <span>Bitterness</span>
+            <input id="bitterness" inputmode="decimal" placeholder="Same as regular page">
+          </label>
+        </div>
         <div class="action-row">
           <button type="button" id="calculate-button" class="primary">Calculate</button>
           <button type="button" id="clear-button">Clear</button>
@@ -76,6 +86,13 @@
           <h2>Batch Mass</h2>
         </div>
         <div class="metric-grid metric-grid-2" id="mass-metrics"></div>
+      </section>
+
+      <section class="result-card">
+        <div class="section-head">
+          <h2>Entered Extras</h2>
+        </div>
+        <div class="metric-grid metric-grid-2" id="extra-metrics"></div>
       </section>
 
       <section class="footnote-card">
