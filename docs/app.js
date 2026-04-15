@@ -245,6 +245,19 @@ document.getElementById("clear-button").addEventListener("click", () => {
   render("Cleared all beer columns.", "success");
 });
 
+document.addEventListener("keydown", (event) => {
+  if (event.defaultPrevented || event.repeat || event.metaKey || event.ctrlKey || event.altKey) {
+    return;
+  }
+
+  if (event.key.toLowerCase() !== "c" || isEditableElement(document.activeElement)) {
+    return;
+  }
+
+  event.preventDefault();
+  render("Calculated from keyboard shortcut.", "success");
+});
+
 for (const button of document.querySelectorAll("[data-preset]")) {
   button.addEventListener("click", () => {
     const preset = PRESETS[button.dataset.preset];
@@ -1374,6 +1387,18 @@ function setStatus(message, variant) {
   } else {
     delete statusMessage.dataset.variant;
   }
+}
+
+function isEditableElement(element) {
+  if (!(element instanceof HTMLElement)) {
+    return false;
+  }
+
+  if (element.isContentEditable) {
+    return true;
+  }
+
+  return ["INPUT", "TEXTAREA", "SELECT"].includes(element.tagName);
 }
 
 function sum(values) {
