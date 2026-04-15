@@ -21,6 +21,7 @@
 - [DONE] 2026-04-13 Create a separate modern mobile-first single-beer page.
 - [DONE] 2026-04-14 Align the mobile page input fields with the regular calculator's supported single-beer inputs.
 - [DONE] 2026-04-14 Expand the regular clone to accept the currently verified two-field single-beer solver pairs.
+- [DONE] 2026-04-15 Unify the split desktop and mobile pages into one responsive modern calculator UI.
 - [PENDING] Recover the exact Sugar Table used by the legacy calculator.
 - [PENDING] Recover the exact Alcohol Table used by the legacy calculator.
 - [PENDING] Confirm the intended corrected form of the published Tabarie formula text.

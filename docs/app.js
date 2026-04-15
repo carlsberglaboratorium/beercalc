@@ -221,9 +221,22 @@ const DOC_ID_VALUES = {
   target: "Target",
 };
 
+const ROW_BY_KEY = Object.fromEntries(ROWS.map((row) => [row.key, row]));
+const PRIMARY_FIELD_KEYS = PRIMARY_INPUT_KEYS;
+const SUPPORT_FIELD_KEYS = ["hl", "color", "bitterness"];
+const OUTPUT_GROUPS = [
+  { title: "Thermal and energy", keys: ["tmxd", "frzp", "calval", "energy", "bod5"] },
+  { title: "Batch mass", keys: ["kg_beer", "kg_oe", "kg_er", "kg_alcohol", "kg_bod5"] },
+];
+const TOTAL_OUTPUT_GROUPS = [
+  { title: "Blend composition", keys: ["oe", "er", "ea", "amas", "avol", "sga", "sge", "sg_beer"] },
+  { title: "Blend fermentability", keys: ["rdf_asbc", "rdf_classic", "adf"] },
+  { title: "Blend totals", keys: ["hl", "color", "bitterness", "kg_beer", "kg_oe", "kg_er", "kg_alcohol", "kg_bod5"] },
+];
+
 const state = createEmptyState();
 
-const bodyElement = document.getElementById("matrix-body");
+const bodyElement = document.getElementById("calculator-layout");
 const statusMessage = document.getElementById("status-message");
 
 document.getElementById("calculate-button").addEventListener("click", () => render());
@@ -281,199 +294,274 @@ function render(message = "", variant = "") {
   }
 
   setStatus(
-    "Legacy matrix ready. Enter any verified two-field single-beer pair, then add hl beer to compare blend totals.",
+    "Responsive BeerCalc ready. Enter any verified two-field single-beer pair, then add hl beer to compare blend totals.",
     "success",
   );
 }
 
 function renderBody(calculations) {
-  bodyElement.innerHTML = ROWS.map((row) => renderRow(row, calculations)).join("");
+  bodyElement.innerHTML = `
+    <div class="card-grid">
+      ${state.beers.map((_, index) => renderBeerCard(index, calculations)).join("")}
+      ${renderTotalCard(calculations.total)}
+      ${renderTargetCard()}
+    </div>
+  `;
+  window.__beercalcSnapshot = buildComparisonSnapshot(calculations);
   attachInputs();
 }
 
-function renderRow(row, calculations) {
-  const cells = [];
-
-  for (let index = 0; index < 5; index += 1) {
-    cells.push(renderBeerCell(row, index, calculations));
-  }
-
-  const rowId = row.key === "hl" ? ' id="variable-row"' : "";
-
-  return `
-    <tr${rowId}>
-      <td class="row-label">${row.label}</td>
-      <td class="unit-label">${row.unit}</td>
-      ${cells.join("")}
-      ${renderTotalCell(row, calculations.total)}
-      ${renderTargetCell(row)}
-    </tr>
-  `;
-}
-
-function renderBeerCell(row, index, calculations) {
+function renderBeerCard(index, calculations) {
   const beerState = state.beers[index];
   const beerResult = calculations.beers[index];
-  const columnKey = `calc_${index}`;
-  const alignClass = row.kind === "text-input" ? "align-left" : "align-right";
+  const title = DOC_ID_VALUES[`calc_${index}`];
+  const pill = state.variableIndex === index ? '<span class="card-pill">Variable volume</span>' : "";
 
-  if (row.kind === "labels") {
-    return `
-      <td class="value-cell classic-label">
-        <div class="cell-pad">${DOC_ID_VALUES[columnKey]}</div>
-      </td>
-    `;
-  }
+  return `
+    <article class="calc-card beer-card" data-column="calc_${index}">
+      <header class="card-header">
+        <div>
+          <p class="eyebrow">Beer column</p>
+          <h2>${title}</h2>
+          <p>Use any verified two-field single-beer pair for this column.</p>
+        </div>
+        ${pill}
+      </header>
+      <div class="card-body">
+        <section class="card-section">
+          <h3>Identity</h3>
+          <div class="field-grid">
+            ${renderTextField(ROW_BY_KEY.beername, index, beerState)}
+          </div>
+        </section>
+        <section class="card-section">
+          <h3>Primary inputs</h3>
+          <div class="field-grid primary-grid">
+            ${PRIMARY_FIELD_KEYS.map((key) => renderBeerInputField(ROW_BY_KEY[key], index, beerState, beerResult)).join("")}
+          </div>
+        </section>
+        <section class="card-section" id="${index === 0 ? "variable-row" : ""}">
+          <h3>Blend inputs</h3>
+          <div class="field-grid support-grid">
+            ${renderBeerInputField(ROW_BY_KEY.hl, index, beerState, beerResult, { variableSelector: true })}
+            ${renderBeerInputField(ROW_BY_KEY.color, index, beerState, beerResult)}
+            ${renderBeerInputField(ROW_BY_KEY.bitterness, index, beerState, beerResult)}
+          </div>
+        </section>
+        ${OUTPUT_GROUPS.map((group) => renderMetricSection(group.title, group.keys, beerResult)).join("")}
+      </div>
+    </article>
+  `;
+}
 
-  if (row.kind === "text-input") {
-    return `
-      <td class="value-cell classic-beer">
-        <div class="cell-pad">
+function renderTotalCard(total) {
+  return `
+    <article class="calc-card total-card" data-column="total_blend">
+      <header class="card-header">
+        <div>
+          <p class="eyebrow">Blend output</p>
+          <h2>${DOC_ID_VALUES.total}</h2>
+          <p>Computed from the active beer columns with hl beer values.</p>
+        </div>
+        <span class="card-pill">Read only</span>
+      </header>
+      <div class="card-body">
+        ${TOTAL_OUTPUT_GROUPS.map((group) => renderMetricSection(group.title, group.keys, total)).join("")}
+      </div>
+    </article>
+  `;
+}
+
+function renderTargetCard() {
+  return `
+    <article class="calc-card target-card" data-column="target">
+      <header class="card-header">
+        <div>
+          <p class="eyebrow">Target solving</p>
+          <h2>${DOC_ID_VALUES.target}</h2>
+          <p>Current supported targets: Color and Bitterness.</p>
+        </div>
+        <span class="card-pill muted">Blend input</span>
+      </header>
+      <div class="card-body">
+        <section class="card-section">
+          <h3>Target values</h3>
+          <div class="field-grid target-grid">
+            ${renderTargetInputField(ROW_BY_KEY.color)}
+            ${renderTargetInputField(ROW_BY_KEY.bitterness)}
+          </div>
+          <p class="target-note">Select the variable beer via the hl beer control in the chosen beer card.</p>
+        </section>
+        <section class="card-section">
+          <h3>Scope note</h3>
+          <div class="metric-grid">
+            ${renderStaticMetric("Supported targets", "Color, Bitterness", "Verified")}
+            ${renderStaticMetric("Unsupported targets", "Composition targets", "Pending forensics")}
+          </div>
+          <p class="support-note">Table-driven gravity rows still follow the current reconstructed BeerCalc tables.</p>
+        </section>
+      </div>
+    </article>
+  `;
+}
+
+function renderTextField(row, index, beerState) {
+  return `
+    <label class="field-card field-wide">
+      <div class="field-head">
+        <span class="field-label">${row.label}</span>
+      </div>
+      <input
+        type="text"
+        data-row="${row.key}"
+        data-index="${index}"
+        value="${escapeAttribute(beerState[row.key] ?? "")}"
+      >
+    </label>
+  `;
+}
+
+function renderBeerInputField(row, index, beerState, beerResult, options = {}) {
+  const rawValue = beerState[row.key] ?? "";
+  const computedValue = formatEditable(beerResult?.[row.key], row.decimals);
+  const value = rawValue !== "" ? rawValue : computedValue;
+  const variableSelector = options.variableSelector
+    ? `
+      <label class="variable-radio">
         <input
-          class="matrix-input text-input classic-beer-input"
-          data-row="${row.key}"
-          data-index="${index}"
-          value="${escapeAttribute(beerState[row.key] ?? "")}"
+          type="radio"
+          name="variable-component"
+          value="${index}"
+          ${state.variableIndex === index ? "checked" : ""}
         >
-        </div>
-      </td>
-    `;
-  }
+        <span class="radio-copy">Variable volume</span>
+      </label>
+    `
+    : "";
 
-  if (row.kind === "number-input" && row.key === "hl") {
-    const value = beerState[row.key] ?? "";
-    return `
-      <td class="value-cell classic-beer headerish">
-        <div class="cell-pad">
-          <div class="hl-stack">
-            <input
-              class="matrix-input classic-beer-input"
-              inputmode="decimal"
-              data-row="${row.key}"
-              data-index="${index}"
-              value="${escapeAttribute(value)}"
-            >
-            <label class="variable-radio">
-              <input
-                type="radio"
-                name="variable-component"
-                value="${index}"
-                ${state.variableIndex === index ? "checked" : ""}
-              >
-            </label>
-          </div>
-        </div>
-      </td>
-    `;
-  }
+  return `
+    <label class="field-card ${options.variableSelector ? "field-wide" : ""}">
+      <div class="field-head">
+        <span class="field-label">${row.label}</span>
+        <span class="field-meta">${row.unit || "derived"}</span>
+      </div>
+      <input
+        inputmode="${row.key === "beername" ? "text" : "decimal"}"
+        data-row="${row.key}"
+        data-index="${index}"
+        value="${escapeAttribute(value)}"
+      >
+      ${variableSelector}
+    </label>
+  `;
+}
 
-  if (row.kind === "number-input" || row.kind === "derived") {
-    const rawValue = beerState[row.key] ?? "";
-    const computedValue = formatEditable(beerResult?.[row.key], row.decimals);
-    const value = rawValue !== "" ? rawValue : computedValue;
-    if (row.kind === "number-input") {
-      return `
-        <td class="value-cell classic-beer">
-          <div class="cell-pad">
-            <input
-              class="matrix-input classic-beer-input"
-              inputmode="decimal"
-              data-row="${row.key}"
-              data-index="${index}"
-              value="${escapeAttribute(value)}"
-            >
-          </div>
-        </td>
-      `;
+function renderTargetInputField(row) {
+  const value = state.target[row.key] ?? "";
+  return `
+    <label class="field-card">
+      <div class="field-head">
+        <span class="field-label">${row.label}</span>
+        <span class="field-meta">${row.unit || "target"}</span>
+      </div>
+      <input
+        inputmode="decimal"
+        data-target="${row.key}"
+        value="${escapeAttribute(value)}"
+      >
+    </label>
+  `;
+}
+
+function renderMetricSection(title, keys, source) {
+  return `
+    <section class="card-section">
+      <h4>${title}</h4>
+      <div class="metric-grid">
+        ${keys.map((key) => renderMetricCard(ROW_BY_KEY[key], source?.[key])).join("")}
+      </div>
+    </section>
+  `;
+}
+
+function renderMetricCard(row, value) {
+  const empty = !Number.isFinite(value);
+  return `
+    <article class="metric-card ${empty ? "empty" : ""}">
+      <span class="metric-label">${row.label}</span>
+      <span class="metric-value">${empty ? "Not available" : formatValue(value, row.decimals)}</span>
+      <span class="metric-unit">${row.unit || "derived"}</span>
+    </article>
+  `;
+}
+
+function renderStaticMetric(label, value, unit) {
+  return `
+    <article class="metric-card">
+      <span class="metric-label">${label}</span>
+      <span class="metric-value">${value}</span>
+      <span class="metric-unit">${unit}</span>
+    </article>
+  `;
+}
+
+function buildComparisonSnapshot(calculations) {
+  const snapshot = {};
+  for (const row of ROWS) {
+    const values = {};
+
+    for (let index = 0; index < 5; index += 1) {
+      values[`calc_${index + 1}`] = snapshotBeerValue(row, index, calculations.beers[index]);
     }
 
-    const cellValue = beerResult?.[row.key];
-    return `
-      <td class="value-cell classic-beer">
-        <div class="cell-pad ${alignClass}">
-          <span class="readonly-value ${alignClass}">${formatValue(cellValue, row.decimals)}</span>
-        </div>
-      </td>
-    `;
+    values.total_blend = snapshotTotalValue(row, calculations.total);
+    values.target = snapshotTargetValue(row);
+    snapshot[row.label] = { unit: row.unit, values };
   }
-
-  return `<td class="value-cell classic-empty"><div class="cell-pad"></div></td>`;
+  return snapshot;
 }
 
-function renderTotalCell(row, total) {
+function snapshotBeerValue(row, index, beerResult) {
   if (row.kind === "labels") {
-    return `
-      <td class="value-cell classic-label">
-        <div class="cell-pad">${DOC_ID_VALUES.total}</div>
-      </td>
-    `;
+    return DOC_ID_VALUES[`calc_${index}`];
   }
 
   if (row.kind === "text-input") {
-    return `<td class="value-cell classic-total"><div class="cell-pad"></div></td>`;
+    return state.beers[index][row.key] ?? "";
   }
 
-  const value = total?.[row.key];
-  const alignClass = "align-right";
-  return `
-    <td class="value-cell classic-total">
-      <div class="cell-pad ${alignClass}">
-        <span class="readonly-value ${alignClass}">${formatValue(value, row.decimals)}</span>
-      </div>
-    </td>
-  `;
+  if (row.kind === "number-input") {
+    const rawValue = state.beers[index][row.key] ?? "";
+    return rawValue !== "" ? rawValue : formatEditable(beerResult?.[row.key], row.decimals);
+  }
+
+  return formatValue(beerResult?.[row.key], row.decimals);
 }
 
-function renderTargetCell(row) {
+function snapshotTotalValue(row, total) {
   if (row.kind === "labels") {
-    return `
-      <td class="value-cell classic-label classic-target">
-        <div class="cell-pad">${DOC_ID_VALUES.target}</div>
-      </td>
-    `;
+    return DOC_ID_VALUES.total;
   }
+  if (row.kind === "text-input") {
+    return "";
+  }
+  return formatValue(total?.[row.key], row.decimals);
+}
 
+function snapshotTargetValue(row) {
+  if (row.kind === "labels") {
+    return DOC_ID_VALUES.target;
+  }
   if (row.key === "beername") {
-    return `
-      <td class="value-cell classic-target">
-        <div class="cell-pad align-left">
-          <span class="readonly-value align-left">for blending</span>
-        </div>
-      </td>
-    `;
+    return "for blending";
   }
-
   if (row.kind === "number-input" && row.target) {
-    const value = state.target[row.key] ?? "";
-    return `
-      <td class="value-cell classic-target">
-        <div class="cell-pad">
-        <input
-          class="matrix-input classic-target-input"
-          inputmode="decimal"
-          data-target="${row.key}"
-          value="${escapeAttribute(value)}"
-        >
-        </div>
-      </td>
-    `;
+    return state.target[row.key] ?? "";
   }
-
   if (row.key === "hl") {
-    return `
-      <td class="value-cell classic-target">
-        <div class="cell-pad">
-          <span class="readonly-value">Variable</span>
-        </div>
-      </td>
-    `;
+    return "Variable";
   }
-
-  return `
-    <td class="value-cell classic-target">
-      <div class="cell-pad"></div>
-    </td>
-  `;
+  return "";
 }
 
 function attachInputs() {
