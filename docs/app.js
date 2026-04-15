@@ -313,11 +313,19 @@ function render(message = "", variant = "") {
 }
 
 function renderBody(calculations) {
+  const orderedCards = [
+    renderBeerCard(0, calculations),
+    renderBeerCard(1, calculations),
+    renderTotalCard(calculations.total),
+    renderBeerCard(2, calculations),
+    renderBeerCard(3, calculations),
+    renderBeerCard(4, calculations),
+    renderTargetCard(),
+  ];
+
   bodyElement.innerHTML = `
     <div class="card-grid">
-      ${state.beers.map((_, index) => renderBeerCard(index, calculations)).join("")}
-      ${renderTotalCard(calculations.total)}
-      ${renderTargetCard()}
+      ${orderedCards.join("")}
     </div>
   `;
   window.__beercalcSnapshot = buildComparisonSnapshot(calculations);
