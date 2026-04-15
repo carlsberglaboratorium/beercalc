@@ -220,6 +220,7 @@ const DOC_ID_VALUES = {
   total: "Total Blend",
   target: "Target",
 };
+const ACTIVE_BEER_INDEXES = [0, 1];
 
 const ROW_BY_KEY = Object.fromEntries(ROWS.map((row) => [row.key, row]));
 const PRIMARY_FIELD_KEYS = PRIMARY_INPUT_KEYS;
@@ -289,6 +290,7 @@ function createEmptyState() {
     })),
     target: { color: "", bitterness: "" },
     variableIndex: 0,
+    mobileView: "calc_0",
   };
 }
 
@@ -313,23 +315,190 @@ function render(message = "", variant = "") {
 }
 
 function renderBody(calculations) {
-  const orderedCards = [
-    renderBeerCard(0, calculations),
-    renderBeerCard(1, calculations),
-    renderTotalCard(calculations.total),
-    renderBeerCard(2, calculations),
-    renderBeerCard(3, calculations),
-    renderBeerCard(4, calculations),
-    renderTargetCard(),
-  ];
-
-  bodyElement.innerHTML = `
-    <div class="card-grid">
-      ${orderedCards.join("")}
-    </div>
-  `;
+  bodyElement.innerHTML = isMobileLayout()
+    ? renderMobileLayout(calculations)
+    : renderDesktopMatrix(calculations);
   window.__beercalcSnapshot = buildComparisonSnapshot(calculations);
   attachInputs();
+}
+
+function renderDesktopMatrix(calculations) {
+  return `
+    <section class="desktop-matrix-wrap">
+      <table class="desktop-matrix">
+        <thead>
+          <tr>
+            <th class="label-head">Field</th>
+            <th class="unit-head">Unit</th>
+            <th>Calc No. 1</th>
+            <th>Calc No. 2</th>
+            <th>Total Blend</th>
+            <th>Target</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${ROWS.map((row) => renderDesktopRow(row, calculations)).join("")}
+        </tbody>
+      </table>
+    </section>
+  `;
+}
+
+function renderDesktopRow(row, calculations) {
+  return `
+    <tr ${row.key === "hl" ? 'id="variable-row"' : ""}>
+      <td class="matrix-row-label">${row.label}</td>
+      <td class="matrix-unit">${row.unit}</td>
+      ${ACTIVE_BEER_INDEXES.map((index) => renderDesktopBeerCell(row, index, calculations)).join("")}
+      ${renderDesktopTotalCell(row, calculations.total)}
+      ${renderDesktopTargetCell(row)}
+    </tr>
+  `;
+}
+
+function renderDesktopBeerCell(row, index, calculations) {
+  const beerState = state.beers[index];
+  const beerResult = calculations.beers[index];
+
+  if (row.kind === "labels") {
+    return `<td class="matrix-cell matrix-doc">${DOC_ID_VALUES[`calc_${index}`]}</td>`;
+  }
+
+  if (row.kind === "text-input") {
+    return `
+      <td class="matrix-cell">
+        <input
+          class="matrix-input"
+          type="text"
+          data-row="${row.key}"
+          data-index="${index}"
+          value="${escapeAttribute(beerState[row.key] ?? "")}"
+        >
+      </td>
+    `;
+  }
+
+  if (row.kind === "number-input") {
+    const rawValue = beerState[row.key] ?? "";
+    const computedValue = formatEditable(beerResult?.[row.key], row.decimals);
+    const value = rawValue !== "" ? rawValue : computedValue;
+    const variableControl = row.key === "hl"
+      ? `
+        <label class="matrix-variable">
+          <input
+            type="radio"
+            name="variable-component"
+            value="${index}"
+            ${state.variableIndex === index ? "checked" : ""}
+          >
+        </label>
+      `
+      : "";
+
+    return `
+      <td class="matrix-cell">
+        <div class="matrix-input-wrap ${row.key === "hl" ? "matrix-input-wrap-hl" : ""}">
+          <input
+            class="matrix-input"
+            inputmode="decimal"
+            data-row="${row.key}"
+            data-index="${index}"
+            value="${escapeAttribute(value)}"
+          >
+          ${variableControl}
+        </div>
+      </td>
+    `;
+  }
+
+  return `<td class="matrix-cell matrix-readonly">${formatValue(beerResult?.[row.key], row.decimals)}</td>`;
+}
+
+function renderDesktopTotalCell(row, total) {
+  if (row.kind === "labels") {
+    return `<td class="matrix-cell matrix-doc matrix-total-head">${DOC_ID_VALUES.total}</td>`;
+  }
+  if (row.kind === "text-input") {
+    return `<td class="matrix-cell matrix-total"></td>`;
+  }
+  return `
+    <td class="matrix-cell matrix-total ${row.kind === "derived" ? "matrix-readonly" : ""}">
+      ${formatValue(total?.[row.key], row.decimals)}
+    </td>
+  `;
+}
+
+function renderDesktopTargetCell(row) {
+  if (row.kind === "labels") {
+    return `<td class="matrix-cell matrix-doc matrix-target-head">${DOC_ID_VALUES.target}</td>`;
+  }
+  if (row.key === "beername") {
+    return `<td class="matrix-cell matrix-target matrix-readonly">for blending</td>`;
+  }
+  if (row.key === "hl") {
+    return `<td class="matrix-cell matrix-target matrix-readonly">Variable</td>`;
+  }
+  if (row.kind === "number-input" && row.target) {
+    const value = state.target[row.key] ?? "";
+    return `
+      <td class="matrix-cell matrix-target">
+        <input
+          class="matrix-input"
+          inputmode="decimal"
+          data-target="${row.key}"
+          value="${escapeAttribute(value)}"
+        >
+      </td>
+    `;
+  }
+  return `<td class="matrix-cell matrix-target"></td>`;
+}
+
+function renderMobileLayout(calculations) {
+  const tabs = [
+    { key: "calc_0", label: "Calc 1" },
+    { key: "calc_1", label: "Calc 2" },
+    { key: "total", label: "Total" },
+    { key: "target", label: "Target" },
+  ];
+
+  return `
+    <section class="mobile-panel-wrap">
+      <div class="mobile-tab-row">
+        ${tabs
+          .map(
+            (tab) => `
+              <button
+                type="button"
+                class="mobile-tab ${state.mobileView === tab.key ? "active" : ""}"
+                data-mobile-view="${tab.key}"
+              >${tab.label}</button>
+            `,
+          )
+          .join("")}
+      </div>
+      <div class="mobile-panel-body">
+        ${renderMobilePanel(calculations)}
+      </div>
+    </section>
+  `;
+}
+
+function renderMobilePanel(calculations) {
+  if (state.mobileView === "calc_1") {
+    return renderBeerCard(1, calculations);
+  }
+  if (state.mobileView === "total") {
+    return renderTotalCard(calculations.total);
+  }
+  if (state.mobileView === "target") {
+    return renderTargetCard();
+  }
+  return renderBeerCard(0, calculations);
+}
+
+function isMobileLayout() {
+  return window.innerWidth < 900;
 }
 
 function renderBeerCard(index, calculations) {
@@ -605,6 +774,13 @@ function attachInputs() {
     radio.addEventListener("change", (event) => {
       state.variableIndex = Number.parseInt(event.target.value, 10);
       setStatus("Updated variable volume column. Press Calculate to refresh results.", "success");
+    });
+  }
+
+  for (const button of bodyElement.querySelectorAll("[data-mobile-view]")) {
+    button.addEventListener("click", (event) => {
+      state.mobileView = event.currentTarget.dataset.mobileView;
+      render();
     });
   }
 }

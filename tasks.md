@@ -26,6 +26,7 @@
 - [DONE] 2026-04-15 Reserve fixed header space for the variable-volume badge so desktop columns stay aligned like a table.
 - [DONE] 2026-04-15 Add the `c` keyboard shortcut to trigger calculation outside editable fields.
 - [DONE] 2026-04-15 Document the deployed Pages URL and prioritize `Total Blend` in the first desktop row.
+- [DONE] 2026-04-15 Condense the modern calculator to a two-beer desktop matrix and a one-panel-at-a-time mobile view.
 - [PENDING] Recover the exact Sugar Table used by the legacy calculator.
 - [PENDING] Recover the exact Alcohol Table used by the legacy calculator.
 - [PENDING] Confirm the intended corrected form of the published Tabarie formula text.
