@@ -6,16 +6,20 @@ calculator at `http://beercalc.com/?action=calculator`.
 Current scope:
 - recover the calculation model from the legacy ASP application
 - document formulas, field semantics, and data dependencies
-- maintain a static client-side comparison clone with the legacy matrix layout
+- maintain a static client-side responsive web calculator for comparison against the legacy site
 - prepare a clean engine-first design for a modern rebuild
 
 Current non-goals:
 - implementing every legacy input path and target mode before the forensic work is complete
 - building a ChatGPT bot before the calculation spec is stable
 
-Static clone:
+GitHub Pages deployment:
+- [https://supreme-engine-92qyywp.pages.github.io/](https://supreme-engine-92qyywp.pages.github.io/)
+- the current Pages site is private/auth-gated, so GitHub login and repo access are required
+
+Static app:
 - [docs/index.html](docs/index.html)
-- [docs/mobile.html](docs/mobile.html)
+- [docs/mobile.html](docs/mobile.html) redirects into the same responsive page
 
 See:
 - [docs/forensics/beercalc-formulas.md](docs/forensics/beercalc-formulas.md)
