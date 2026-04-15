@@ -570,21 +570,19 @@ function attachInputs() {
       const index = Number.parseInt(event.target.dataset.index, 10);
       const row = event.target.dataset.row;
       state.beers[index][row] = event.target.value;
-      render();
     });
   }
 
   for (const input of bodyElement.querySelectorAll("[data-target]")) {
     input.addEventListener("input", (event) => {
       state.target[event.target.dataset.target] = event.target.value;
-      render();
     });
   }
 
   for (const radio of bodyElement.querySelectorAll("input[type='radio'][name='variable-component']")) {
     radio.addEventListener("change", (event) => {
       state.variableIndex = Number.parseInt(event.target.value, 10);
-      render("Updated variable volume column.", "success");
+      setStatus("Updated variable volume column. Press Calculate to refresh results.", "success");
     });
   }
 }
