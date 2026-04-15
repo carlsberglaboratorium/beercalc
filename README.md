@@ -15,7 +15,6 @@ Current non-goals:
 
 GitHub Pages deployment:
 - [https://supreme-engine-92qyywp.pages.github.io/](https://supreme-engine-92qyywp.pages.github.io/)
-- the current Pages site is private/auth-gated, so GitHub login and repo access are required
 
 Static app:
 - [docs/index.html](docs/index.html)
