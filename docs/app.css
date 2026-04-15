@@ -230,6 +230,10 @@ a {
   white-space: nowrap;
 }
 
+.card-pill.placeholder {
+  visibility: hidden;
+}
+
 .card-pill.muted {
   background: rgba(155, 93, 22, 0.1);
   color: var(--warm);

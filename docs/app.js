@@ -315,7 +315,8 @@ function renderBeerCard(index, calculations) {
   const beerState = state.beers[index];
   const beerResult = calculations.beers[index];
   const title = DOC_ID_VALUES[`calc_${index}`];
-  const pill = state.variableIndex === index ? '<span class="card-pill">Variable volume</span>' : "";
+  const pillClass = state.variableIndex === index ? "card-pill" : "card-pill placeholder";
+  const pillText = state.variableIndex === index ? "Variable volume" : "Variable volume";
 
   return `
     <article class="calc-card beer-card" data-column="calc_${index}">
@@ -325,7 +326,7 @@ function renderBeerCard(index, calculations) {
           <h2>${title}</h2>
           <p>Use any verified two-field single-beer pair for this column.</p>
         </div>
-        ${pill}
+        <span class="${pillClass}">${pillText}</span>
       </header>
       <div class="card-body">
         <section class="card-section">
