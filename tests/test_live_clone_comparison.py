@@ -181,44 +181,7 @@ def _numeric_value(table: dict[str, Any], row_label: str, column: str) -> float:
 
 
 def _capture_local_result_table(page: Page) -> dict[str, dict[str, Any]]:
-    return page.evaluate(
-        """
-        (columns) => {
-          function cellValue(td) {
-            const inputs = [...td.querySelectorAll("input")]
-              .filter((element) => !["radio", "submit", "hidden"].includes(element.type));
-            if (inputs.length > 0) {
-              return inputs.map((element) => element.value ?? "").join(" | ");
-            }
-            return td.innerText.replace(/\\s+/g, " ").trim();
-          }
-
-          const result = {};
-          for (const row of document.querySelectorAll("#matrix-body > tr")) {
-            const cells = [...row.querySelectorAll(":scope > td")];
-            if (cells.length < 9) {
-              continue;
-            }
-
-            const label = cells[0].innerText.replace(/\\s+/g, " ").trim();
-            if (!label) {
-              continue;
-            }
-
-            const unit = cells[1].innerText.replace(/\\s+/g, " ").trim();
-            const values = {};
-            for (let index = 0; index < columns.length; index += 1) {
-              values[columns[index]] = cellValue(cells[index + 2]);
-            }
-
-            result[label] = { unit, values };
-          }
-
-          return result;
-        }
-        """,
-        LOCAL_COLUMNS,
-    )
+    return page.evaluate("() => window.__beercalcSnapshot")
 
 
 def _fill_local_clone(
@@ -235,7 +198,7 @@ def _fill_local_clone(
         for field_name, value in beer.items():
             page.locator(f"[data-row='{field_name}'][data-index='{index}']").fill(value)
 
-    page.locator(f"#variable-row input[name='variable-component'][value='{variable_index}']").check()
+    page.locator(f"input[name='variable-component'][value='{variable_index}']").check()
 
     for field_name, value in target.items():
         page.locator(f"[data-target='{field_name}']").fill(value)

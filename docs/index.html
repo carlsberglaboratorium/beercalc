@@ -3,89 +3,63 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>The Scandinavian Beer Calculator</title>
+    <title>BeerCalc</title>
     <link rel="stylesheet" href="app.css">
   </head>
   <body>
-    <main class="legacy-page">
-      <aside class="legacy-sidebar">
-        <nav class="sidebar-nav">
-          <h2>Main menu</h2>
-          <ul>
-            <li><a href="#calculator">Calculator</a></li>
-            <li><a href="forensics/beercalc-formulas.md">Instructions</a></li>
-            <li><a href="forensics/playwright-regression-capture.md">Exercises</a></li>
-            <li><a href="forensics/source-matrix.md">About</a></li>
-            <li><a href="forensics/authoritative-sources.md">Contact</a></li>
-            <li><a href="forensics/blend-equations-and-targets.md">Print-friendly</a></li>
-            <li><a href="forensics/single-beer-solver-matrix.md">Export to Excel</a></li>
-          </ul>
-        </nav>
+    <main class="page-shell">
+      <section class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">Responsive Beer Calculator</p>
+          <h1>BeerCalc</h1>
+          <p class="lede">
+            One adaptive calculator for mobile and desktop, built from the
+            verified BeerCalc solver paths rather than the legacy screen chrome.
+          </p>
+        </div>
+        <div class="hero-note">
+          <p class="hero-note-label">Current engine scope</p>
+          <p>
+            Verified single-beer input pairs, blend totals, and
+            Color/Bitterness target solving are supported. Table-driven gravity
+            paths still use the current reconstructed BeerCalc tables.
+          </p>
+        </div>
+      </section>
 
-        <div class="sidebar-divider"></div>
-
-        <section class="comparison-panel">
-          <h2>Comparison fixtures</h2>
-          <div class="fixture-buttons">
-            <button type="button" data-preset="single">Single Beer</button>
-            <button type="button" data-preset="identical_blend">Identical Blend</button>
-            <button type="button" data-preset="non_identical_blend">Blend</button>
-            <button type="button" data-preset="target_color">Target Color</button>
+      <section class="control-card">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Fixtures</p>
+            <h2>Load comparison scenarios</h2>
           </div>
-        </section>
-
-        <div class="seal">
-          <div class="seal-inner">
-            <span class="seal-year">Est.1925</span>
-            <span class="seal-name">Scandinavian School of Brewing</span>
+          <div class="action-row">
+            <button type="button" id="calculate-button" class="primary">Calculate</button>
+            <button type="button" id="clear-button">Clear</button>
           </div>
         </div>
-      </aside>
+        <div class="fixture-row">
+          <button type="button" data-preset="single">Single Beer</button>
+          <button type="button" data-preset="identical_blend">Identical Blend</button>
+          <button type="button" data-preset="non_identical_blend">Blend</button>
+          <button type="button" data-preset="target_color">Target Color</button>
+        </div>
+        <p id="status-message" class="status-message">
+          Enter any verified two-field single-beer pair in a column to calculate
+          the responsive BeerCalc view.
+        </p>
+      </section>
 
-      <section class="legacy-main" id="calculator">
-        <header class="title-bar">
-          <h1>The Scandinavian Beer Calculator</h1>
-          <p id="status-message" class="status-message">
-            Enter any verified two-field single-beer pair in a column to
-            calculate the legacy comparison path.
-          </p>
-        </header>
+      <section id="calculator-layout" class="calculator-layout"></section>
 
-        <section class="matrix-wrap">
-          <table class="calc-matrix" id="calc-matrix">
-            <thead>
-              <tr>
-                <th class="doc-head">Doc. id:</th>
-                <th class="unit-head"></th>
-                <th>Calc No. 1</th>
-                <th>Calc No. 2</th>
-                <th>Calc No. 3</th>
-                <th>Calc No. 4</th>
-                <th>Calc No. 5</th>
-                <th class="total-head">Total Blend</th>
-                <th class="target-head">Target</th>
-              </tr>
-            </thead>
-            <tbody id="matrix-body"></tbody>
-          </table>
-        </section>
-
-        <section class="button-strip">
-          <button type="button" class="legacy-button primary" id="calculate-button">Calculate</button>
-          <button type="button" class="legacy-button" id="clear-button">Clear</button>
-          <button type="button" class="legacy-button" data-preset="single">Single</button>
-          <button type="button" class="legacy-button" data-preset="identical_blend">Identical</button>
-          <button type="button" class="legacy-button" data-preset="non_identical_blend">Blend</button>
-          <button type="button" class="legacy-button" data-preset="target_color">Target</button>
-        </section>
-
-        <section class="engine-note">
-          <p>
-            This clone now supports the currently verified single-beer solver
-            pairs, plus blend totals and Color/Bitterness targets. Table-driven
-            gravity paths still use the current reconstructed BeerCalc tables.
-          </p>
-        </section>
+      <section class="footnote-card">
+        <p>
+          The docs still contain the forensic source trail and comparison notes:
+          <a href="forensics/beercalc-formulas.md">formulas</a>,
+          <a href="forensics/source-matrix.md">source matrix</a>,
+          <a href="forensics/single-beer-solver-matrix.md">solver matrix</a>,
+          and <a href="forensics/blend-equations-and-targets.md">blend equations</a>.
+        </p>
       </section>
     </main>
 
