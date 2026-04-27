@@ -1,0 +1,7 @@
+BeerCalc
+Copyright 2026 Carlsberg Laboratorium
+
+This repository contains a modern clean-room reimplementation and documentation
+effort based on observed BeerCalc behavior and public brewing references.
+
+It does not include the original legacy BeerCalc source code.

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import functools
 import math
+import os
 import sys
 import threading
 from dataclasses import dataclass
@@ -13,6 +14,9 @@ from typing import Any
 
 import pytest
 from playwright.sync_api import Browser, Page, sync_playwright
+
+if os.environ.get("LIVE_BEERCALC_COMPARISON") != "1":
+    pytestmark = pytest.mark.skip(reason="Set LIVE_BEERCALC_COMPARISON=1 to run live-site comparison tests.")
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "scripts"))
